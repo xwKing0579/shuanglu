@@ -1,0 +1,418 @@
+[
+    {
+        "tipsList": [
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "销售人员和投保人未同框",
+                "groupInfo": "4.2",
+                "amendmentCausePreset": "驳回补录错误节点",
+                "templateContent": {
+                    "executeName": "王皓轩",
+                    "speechContent": "<p><span style=\"font-size:14px\"><span style=\"color:#07a9fe\"><u>销售人员：</u></span>这是<u><span style=\"color:#f39c12\"><a href=\"{&quot;fileCode&quot;:&quot;d00d52a5c3414e139983a76252005a05&quot;,&quot;fileName&quot;:&quot;投保提示书&quot;,&quot;custRole&quot;:&quot;T&quot;,&quot;broadcast&quot;:&quot;N&quot;,&quot;type&quot;:&quot;t001&quot;}\" target=\"\">投保提示书</a></span></u>，为保障您的权益，请您认真阅读并签字确认。请销售人员观察左上角镜头画面，确保可拍摄到手部书写动作，并注意和客户同框，完整出现在左上角画面中。</span></p>",
+                    "signType": "qrcode",
+                    "executeRole": "投保人",
+                    "voiceContent": "这是投保提示书，为保障您的权益，请您认真阅读并签字确认。请销售人员观察左上角镜头画面，确保可拍摄到手部书写动作，并注意和客户同框，完整出现在左上角画面中。"
+                },
+                "templateType": "13",
+                "templateDesc": "授权与声明",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "buckleScore": "10",
+                    "isOpen": true,
+                    "rtcLocalFaceNumber": "1",
+                    "rtcDistalFaceNumber": "1",
+                    "localFaceNumber": "1"
+                },
+                "subTitle": "展示投保提示书",
+                "canSkip": 1
+            },
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "证件识别失败",
+                "groupInfo": "3.1",
+                "amendmentCausePreset": "请补录该环节",
+                "templateContent": {
+                    "cardName": "王皓轩",
+                    "cardId": "622822199503170037",
+                    "speechContent": "<p><span style=\"font-size:14px\"><span style=\"color:#07a9fe\"><u>销售人员：</u></span>请投保人展示身份证件。</span></p>",
+                    "buckleScore": "10",
+                    "executeRole": "投保人",
+                    "voiceContent": "请投保人展示身份证件。"
+                },
+                "templateType": "10",
+                "templateDesc": "证件识别",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "isOpen": false
+                },
+                "subTitle": "投保人身份确认",
+                "canSkip": 1
+            }
+        ],
+        "mainTitle": "投保信息真实性及犹豫期",
+        "mainNode": "节点三",
+        "mainName": "投保信息真实性及犹豫期"
+    },
+    {
+        "tipsList": [
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "销售人员和投保人未同框",
+                "groupInfo": "1.1",
+                "amendmentCausePreset": "请补录错误节点，确保同框",
+                "templateContent": {
+                    "voiceContent": "王皓轩先生，您好，我是保险上海分公司的销售人员李明。",
+                    "speechContent": "<p><span style=\"font-size:14px\"><span style=\"color:#07a9fe\"><u>销售人员：</u></span>王皓轩先生，您好，我是保险上海分公司的销售人员李明。</span></p>"
+                },
+                "templateType": "1",
+                "templateDesc": "语音播报",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "buckleScore": "10",
+                    "isOpen": true,
+                    "rtcLocalFaceNumber": "1",
+                    "rtcDistalFaceNumber": "1",
+                    "localFaceNumber": "1"
+                },
+                "subTitle": "销售人员介绍",
+                "canSkip": 1
+            },
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "执业证照片有误/不清晰",
+                "groupInfo": "1.2",
+                "amendmentCausePreset": "请重新上传执业证照片，并补录错误节点",
+                "templateContent": {
+                    "voiceContent": "请销售人员点此链接出示执业证。请和客户保持同框，注意显示屏左上角脸部显示完整。",
+                    "speechContent": "<p><span style=\"font-size:14px\">请销售人员<span style=\"color:#f39c12\"><u><a href=\"{&quot;type&quot;:&quot;t003&quot;,&quot;fileName&quot;:&quot;执业证&quot;}\" target=\"\">点此链接出示执业证</a></u></span>。请和客户保持同框，注意显示屏左上角脸部显示完整。</span></p>"
+                },
+                "templateType": "9",
+                "templateDesc": "执业证展示",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "buckleScore": "10",
+                    "isOpen": true,
+                    "rtcLocalFaceNumber": "1",
+                    "rtcDistalFaceNumber": "1",
+                    "localFaceNumber": "1"
+                },
+                "subTitle": "执业证展示",
+                "canSkip": 1
+            }
+        ],
+        "mainTitle": "开场",
+        "mainNode": "节点一",
+        "mainName": "开场"
+    },
+    {
+        "tipsList": [
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "销售人员和投保人未同框 ；客户回答不清晰",
+                "groupInfo": "2.1",
+                "amendmentCausePreset": "请补录错误节点，确保同框；请补录错误节点，注意客户回答应清晰",
+                "templateContent": {
+                    "voiceContent": "需要提醒您的是，此次录音录像过程对于今后您维护权益非常关键，请您认真阅读您签署文件的具体内容，如实回答相关问题。如果我向您做出任何与书面文件内容不一致的承诺，建议您与我通过书面形式予以确认，以便更好的维护您的合法权益。请问您是否明白？",
+                    "speechContent": "<p><span style=\"font-size:14px\"><span style=\"color:#07a9fe\"><u>销售人员：</u></span>需要提醒您的是，此次录音录像过程对于今后您维护权益非常关键，请您认真阅读您签署文件的具体内容，如实回答相关问题。如果我向您做出任何与书面文件内容不一致的承诺，建议您与我通过书面形式予以确认，以便更好地维护您的合法权益。请问您是否明白？</span></p>",
+                    "buckleScore": "10",
+                    "voiceParam": "明白",
+                    "executeRole": "投保人"
+                },
+                "templateType": "2",
+                "templateDesc": "语音识别",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "buckleScore": "10",
+                    "isOpen": true,
+                    "rtcLocalFaceNumber": "1",
+                    "rtcDistalFaceNumber": "1",
+                    "localFaceNumber": "1"
+                },
+                "subTitle": "提醒投保人注意",
+                "canSkip": 1
+            }
+        ],
+        "mainTitle": "告知声明",
+        "mainNode": "节点二",
+        "mainName": "告知声明"
+    },
+    {
+        "tipsList": [
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "证件识别失败",
+                "groupInfo": "3.1",
+                "amendmentCausePreset": "请补录该环节",
+                "templateContent": {
+                    "cardName": "王皓轩",
+                    "cardId": "622822199503170037",
+                    "speechContent": "<p><span style=\"font-size:14px\"><span style=\"color:#07a9fe\"><u>销售人员：</u></span>请投保人展示身份证件。</span></p>",
+                    "buckleScore": "10",
+                    "executeRole": "投保人",
+                    "voiceContent": "请投保人展示身份证件。"
+                },
+                "templateType": "10",
+                "templateDesc": "证件识别",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "isOpen": false
+                },
+                "subTitle": "投保人身份确认",
+                "canSkip": 1
+            }
+        ],
+        "mainTitle": "投保信息真实性及犹豫期",
+        "mainNode": "节点三",
+        "mainName": "投保信息真实性及犹豫期"
+    },
+    {
+        "tipsList": [
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "销售人员和投保人未同框；",
+                "groupInfo": "4.1",
+                "amendmentCausePreset": "请补录错误节点",
+                "templateContent": {
+                    "voiceContent": "销售过程中我已向您详细讲解人身保险投保提示书、免除保险人责任条款、产品说明书、投保单。为保障您的权益，接下来请您阅读并核实是否与我讲解的内容一致，如您发现任何不一致的地方，请您当场提出。接下来，请销售人员向投保人展示相关文件。",
+                    "speechContent": "<p><span style=\"font-size:14px\"><span style=\"color:#07a9fe\"><u>销售人员：</u></span>销售过程中我已向您详细讲解人身保险投保提示书、免除保险人责任条款、产品说明书、投保单。为保障您的权益，接下来请您阅读并核实是否与我讲解的内容一致，如您发现任何不一致的地方，请您当场提出。接下来，请销售人员向投保人展示相关文件。</span></p>"
+                },
+                "templateType": "1",
+                "templateDesc": "语音播报",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "buckleScore": "10",
+                    "isOpen": true,
+                    "rtcLocalFaceNumber": "1",
+                    "rtcDistalFaceNumber": "1",
+                    "localFaceNumber": "1"
+                },
+                "subTitle": "说明保险责任",
+                "canSkip": 1
+            },
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "销售人员和投保人未同框",
+                "groupInfo": "4.2",
+                "amendmentCausePreset": "驳回补录错误节点",
+                "templateContent": {
+                    "executeName": "王皓轩",
+                    "speechContent": "<p><span style=\"font-size:14px\"><span style=\"color:#07a9fe\"><u>销售人员：</u></span>这是<u><span style=\"color:#f39c12\"><a href=\"{&quot;fileCode&quot;:&quot;d00d52a5c3414e139983a76252005a05&quot;,&quot;fileName&quot;:&quot;投保提示书&quot;,&quot;custRole&quot;:&quot;T&quot;,&quot;broadcast&quot;:&quot;N&quot;,&quot;type&quot;:&quot;t001&quot;}\" target=\"\">投保提示书</a></span></u>，为保障您的权益，请您认真阅读并签字确认。请销售人员观察左上角镜头画面，确保可拍摄到手部书写动作，并注意和客户同框，完整出现在左上角画面中。</span></p>",
+                    "signType": "qrcode",
+                    "executeRole": "投保人",
+                    "voiceContent": "这是投保提示书，为保障您的权益，请您认真阅读并签字确认。请销售人员观察左上角镜头画面，确保可拍摄到手部书写动作，并注意和客户同框，完整出现在左上角画面中。"
+                },
+                "templateType": "7",
+                "templateDesc": "PDF展示、签字",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "buckleScore": "10",
+                    "isOpen": true,
+                    "rtcLocalFaceNumber": "1",
+                    "rtcDistalFaceNumber": "1",
+                    "localFaceNumber": "1"
+                },
+                "subTitle": "展示投保提示书",
+                "canSkip": 1
+            },
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "销售人员和投保人未同框；免责条款未完整播报",
+                "groupInfo": "4.3",
+                "amendmentCausePreset": "请补录错误节点；请重新录制所有节点，在免责条款播报完成前不要进行操作",
+                "templateContent": {
+                    "voiceContent": "这是终身疾病保险的免除保险人责任的条款，请您认真了解, 稍后请您签字确认。",
+                    "speechContent": "<p><span style=\"font-size:14px\"><span style=\"color:#07a9fe\"><u>销售人员：</u></span>这是终身疾病保险的<u><span style=\"color:#f39c12\"><a href=\"{&quot;fileCode&quot;:&quot;1157d165693a4627854b8ea8437b5629&quot;,&quot;custRole&quot;:&quot;T&quot;,&quot;fileName&quot;:&quot;免除保险人责任的条款&quot;,&quot;broadcast&quot;:&quot;Y&quot;,&quot;type&quot;:&quot;t002&quot;}\" target=\"\">免除保险人责任的条款</a></span></u>，请您认真了解, 稍后请您签字确认。</span></p>"
+                },
+                "templateType": "3",
+                "templateDesc": "PDF展示",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "buckleScore": "10",
+                    "isOpen": true,
+                    "rtcLocalFaceNumber": "1",
+                    "rtcDistalFaceNumber": "1",
+                    "localFaceNumber": "1"
+                },
+                "subTitle": "展示保险人责任条款",
+                "canSkip": 1
+            },
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "销售人员和投保人未同框",
+                "groupInfo": "4.5",
+                "amendmentCausePreset": "请补录错误节点",
+                "templateContent": {
+                    "voiceContent": "这是终身疾病保险的保险条款，请您认真阅读。",
+                    "speechContent": "<p><span style=\"font-size:14px\"><span style=\"color:#07a9fe\"><u>销售人员：</u></span>这是终身疾病保险的<u><span style=\"color:#f39c12\"><a href=\"{&quot;fileCode&quot;:&quot;597c30ae5db34b2abb3992e75c11480f&quot;,&quot;custRole&quot;:&quot;T&quot;,&quot;fileName&quot;:&quot;保险条款&quot;,&quot;broadcast&quot;:&quot;N&quot;,&quot;type&quot;:&quot;t002&quot;,&quot;cutdown&quot;:&quot;10&quot;}\" target=\"\">保险条款</a></span></u>，请您认真阅读。</span></p>"
+                },
+                "templateType": "3",
+                "templateDesc": "PDF展示",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "buckleScore": "10",
+                    "isOpen": true,
+                    "rtcLocalFaceNumber": "1",
+                    "rtcDistalFaceNumber": "1",
+                    "localFaceNumber": "1"
+                },
+                "subTitle": "展示保险条款",
+                "canSkip": 1
+            }
+        ],
+        "mainTitle": "投保提示书、产品说明书、免责条款书面说明、风险提示、投保单",
+        "mainNode": "节点四",
+        "mainName": "投保提示书、产品说明书、免责条款书面说明、风险提示、投保单"
+    },
+    {
+        "tipsList": [
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "人脸核验失败",
+                "groupInfo": "5.1",
+                "amendmentCausePreset": "请补录错误节点",
+                "templateContent": {
+                    "cardName": "王皓轩",
+                    "cardId": "622822199503170037",
+                    "speechContent": "<p>请投保人进行人脸核验。</p>",
+                    "buckleScore": "10",
+                    "executeRole": "投保人",
+                    "voiceContent": "请投保人进行人脸核验。"
+                },
+                "templateType": "12",
+                "templateDesc": "人脸核验",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "buckleScore": "10",
+                    "isOpen": true,
+                    "rtcLocalFaceNumber": "1",
+                    "rtcDistalFaceNumber": "1",
+                    "localFaceNumber": "1"
+                },
+                "subTitle": "投保人人脸核验",
+                "canSkip": 1
+            }
+        ],
+        "mainTitle": "人证合一识别",
+        "mainNode": "节点五",
+        "mainName": "人证合一识别"
+    },
+    {
+        "tipsList": [
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "客户回答不清晰且未录制签名动作",
+                "groupInfo": "6.1",
+                "amendmentCausePreset": "请重新录制所有节点，注意客户需对亲笔签名做肯定回答",
+                "templateContent": {
+                    "executeName": "王皓轩",
+                    "signType": "kanban",
+                    "voiceParam": "是的",
+                    "voiceContent": "请投保人王皓轩签名",
+                    "speechContent": "<p><span style=\"font-size:14px\">请投保人王皓轩签名</span></p>",
+                    "signSpeechContent": "<p><span style=\"font-size:14px\">王皓轩，请问是您的亲笔签名吗？</span></p>",
+                    "buckleScore": "10",
+                    "signVoiceContent": "王皓轩，请问是您的亲笔签名吗？",
+                    "executeRole": "投保人"
+                },
+                "templateType": "5",
+                "templateDesc": "签字、语音识别",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "buckleScore": "10",
+                    "isOpen": true,
+                    "rtcLocalFaceNumber": "1",
+                    "rtcDistalFaceNumber": "1",
+                    "localFaceNumber": "1"
+                },
+                "subTitle": "投保人签字确认",
+                "canSkip": 1
+            },
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "客户回答不清晰且未录制签名动作",
+                "groupInfo": "6.2",
+                "amendmentCausePreset": "请重新录制所有节点，注意客户需对亲笔签名做肯定回答",
+                "templateContent": {
+                    "executeName": "本",
+                    "signType": "kanban",
+                    "voiceParam": "是的",
+                    "voiceContent": "请被保人本签名",
+                    "speechContent": "<p>请被保人本签名</p>",
+                    "signSpeechContent": "<p><span style=\"font-size:14px\">本，请问是您的亲笔签名吗？</span></p>",
+                    "buckleScore": "10",
+                    "signVoiceContent": "本，请问是您的亲笔签名吗？",
+                    "executeRole": "被保人"
+                },
+                "templateType": "5",
+                "templateDesc": "签字、语音识别",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "buckleScore": "10",
+                    "isOpen": true,
+                    "rtcLocalFaceNumber": "1",
+                    "rtcDistalFaceNumber": "1",
+                    "localFaceNumber": "1"
+                },
+                "subTitle": "被保人签字确认",
+                "canSkip": 1
+            },
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "客户回答不清晰且未录制签名动作",
+                "groupInfo": "6.3",
+                "amendmentCausePreset": "请重新录制所有节点，注意客户需对亲笔签名做肯定回答",
+                "templateContent": {
+                    "executeName": "李明",
+                    "speechContent": "<p><span style=\"font-size:14px\">请销售员李明签名</span></p>",
+                    "signType": "kanban",
+                    "executeRole": "业务员",
+                    "voiceContent": "请销售员李明签名"
+                },
+                "templateType": "4",
+                "templateDesc": "签字",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "buckleScore": "10",
+                    "isOpen": true,
+                    "rtcLocalFaceNumber": "1",
+                    "rtcDistalFaceNumber": "1",
+                    "localFaceNumber": "1"
+                },
+                "subTitle": "营销员签字确认",
+                "canSkip": 1
+            }
+        ],
+        "mainTitle": "签字确认",
+        "mainNode": "节点六",
+        "mainName": "签字确认"
+    },
+    {
+        "tipsList": [
+            {
+                "isAutoChoose": 1,
+                "auditCausePreset": "",
+                "groupInfo": "7.1",
+                "amendmentCausePreset": null,
+                "templateContent": {
+                    "voiceContent": " 李明伙伴，本次视频录制已经结束。如无问题，请及时上传双录视频并关注质检结果。如15个工作日未质检通过，将被撤单处理。感谢您的辛勤努力。",
+                    "speechContent": "<p><span style=\"font-size:14px\"><strong><u>李明</u></strong>伙伴，本次视频录制已经结束。</span></p><p><span style=\"font-size:14px\">如无问题，请及时上传双录视频并关注质检结果。如15个工作日未质检通过，将被撤单处理。</span></p><p><span style=\"font-size:14px\">感谢您的辛勤努力。</span></p>"
+                },
+                "templateType": "1",
+                "templateDesc": "语音播报",
+                "canPlayVoice": 1,
+                "faceLocation": {
+                    "buckleScore": "10",
+                    "isOpen": true,
+                    "rtcLocalFaceNumber": "1",
+                    "rtcDistalFaceNumber": "1",
+                    "localFaceNumber": "1"
+                },
+                "subTitle": "结束语",
+                "canSkip": 1
+            }
+        ],
+        "mainTitle": "结束语",
+        "mainNode": "节点七",
+        "mainName": "结束语"
+    }
+]

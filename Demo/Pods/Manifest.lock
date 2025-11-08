@@ -1,0 +1,81 @@
+PODS:
+  - BuglyPro (2.7.55.1)
+  - CocoaAsyncSocket (7.6.5)
+  - IQKeyboardManager (6.5.11)
+  - LBXZBarSDK (1.3.5)
+  - Masonry (1.1.0)
+  - MJRefresh (3.7.6)
+  - MoonLight_iOS (2.1.0)
+  - SDWebImage (5.19.2):
+    - SDWebImage/Core (= 5.19.2)
+  - SDWebImage/Core (5.19.2)
+  - SQLiteRepairKit (1.3.0):
+    - WCDBOptimizedSQLCipher (~> 1.3.0)
+  - TXIMSDK_iOS (5.1.62)
+  - TXLiteAVSDK_TRTC (11.3.14333):
+    - TXLiteAVSDK_TRTC/TRTC (= 11.3.14333)
+  - TXLiteAVSDK_TRTC/TRTC (11.3.14333)
+  - WCDB (1.1.0):
+    - SQLiteRepairKit (~> 1.3.0)
+    - WCDBOptimizedSQLCipher (~> 1.3.0)
+  - WCDBOptimizedSQLCipher (1.3.0)
+  - WebViewJavascriptBridge (6.0.3)
+  - WechatOpenSDK (2.0.4)
+  - YYModel (1.0.4)
+
+DEPENDENCIES:
+  - BuglyPro
+  - CocoaAsyncSocket
+  - IQKeyboardManager
+  - LBXZBarSDK
+  - Masonry
+  - MJRefresh
+  - MoonLight_iOS
+  - SDWebImage
+  - TXIMSDK_iOS
+  - TXLiteAVSDK_TRTC (= 11.3.14333)
+  - WCDB
+  - WebViewJavascriptBridge (~> 6.0)
+  - WechatOpenSDK
+  - YYModel
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs.git:
+    - BuglyPro
+    - CocoaAsyncSocket
+    - IQKeyboardManager
+    - LBXZBarSDK
+    - Masonry
+    - MJRefresh
+    - MoonLight_iOS
+    - SDWebImage
+    - SQLiteRepairKit
+    - TXIMSDK_iOS
+    - TXLiteAVSDK_TRTC
+    - WCDB
+    - WCDBOptimizedSQLCipher
+    - WebViewJavascriptBridge
+    - WechatOpenSDK
+    - YYModel
+
+SPEC CHECKSUMS:
+  BuglyPro: 039fd58646589401ae72cb64b5fb14bfac8680f0
+  CocoaAsyncSocket: 065fd1e645c7abab64f7a6a2007a48038fdc6a99
+  IQKeyboardManager: ef43ce1ba1e5aaf4adf222c0a46f39761f246879
+  LBXZBarSDK: db826d1265fbb4fbdbb2f30d7d1e96142e32bfff
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  MJRefresh: 2fe7fb43a5167ceda20bb7e63f130c04fd1814a5
+  MoonLight_iOS: 77ba7aaa2c448cb52cac504c0cea5c9133871208
+  SDWebImage: dfe95b2466a9823cf9f0c6d01217c06550d7b29a
+  SQLiteRepairKit: a66145aadae91886c800f75e16f5cc6476af1a93
+  TXIMSDK_iOS: 4016cc84a61db57fc8ca024becf47ad229bbeef1
+  TXLiteAVSDK_TRTC: 782401cf733d676c849a7d0a2f50150e1173351b
+  WCDB: 3767097e36d1cf3179620368593ccc585278fbc1
+  WCDBOptimizedSQLCipher: fc5d49fe6761e54aad29e88da01b6fc1283e5759
+  WebViewJavascriptBridge: 7f5bc4d3581e672e8f32bd0f812d54bc69bb8e29
+  WechatOpenSDK: 290989072e87b79d52225a01bb4e5e58f6f88593
+  YYModel: 2a7fdd96aaa4b86a824e26d0c517de8928c04b30
+
+PODFILE CHECKSUM: e4ab55e528b4009f455031ebd88aa8a3f7cebe0d
+
+COCOAPODS: 1.15.0

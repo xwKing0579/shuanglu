@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VariablesViewState
+   version = "1.0">
+   <ContextStates>
+      <ContextState
+         contextName = "-[YcorePDFView goToPage:]:YcorePDFView.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "self.pdfView.document.pages">
+            </PersistentString>
+            <PersistentString
+               value = "self.pdfView.document">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordLogic chouldAutoStartASR]:YcoreRecordLogic.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "type">
+            </PersistentString>
+            <PersistentString
+               value = "self.tipManager.subTipModel">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreOpenUrlManager handleOpenURL:]:YcoreOpenUrlManager.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "urlString">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "__42-[YcoreMediaManagerViewController getTips]_block_invoke:YcoreMediaManagerViewController.m">
+      </ContextState>
+      <ContextState
+         contextName = "__48-[YcoreRecordLogic yc_getPDFFileWithCompletion:]_block_invoke:YcoreRecordLogic.m">
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordLogic getCellModelOfTipTextWithTextIsTipSpeechContent:]:YcoreRecordLogic.m">
+         <PersistentStrings>
+            <PersistentString
+               value = " cellModel.choosed">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "__52-[YcoreRecordLogic getListViewSectionModelWithType:]_block_invoke:YcoreRecordLogic.m">
+      </ContextState>
+      <ContextState
+         contextName = "__34-[YcoreOpenUrlManager loginAgain:]_block_invoke_2:YcoreOpenUrlManager.m">
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordLogic getSyncScreenUrlWithType:isRemote:]:YcoreRecordLogic.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "[YcoreUserManager sharedInstance].baseUrl">
+            </PersistentString>
+            <PersistentString
+               value = "phoneNumber">
+            </PersistentString>
+            <PersistentString
+               value = "self.tipManager">
+            </PersistentString>
+            <PersistentString
+               value = "insuranceNo">
+            </PersistentString>
+            <PersistentString
+               value = "bean">
+            </PersistentString>
+            <PersistentString
+               value = "self.tipManager.tipModel">
+            </PersistentString>
+            <PersistentString
+               value = "isGedai">
+            </PersistentString>
+            <PersistentString
+               value = "self.transactionId">
+            </PersistentString>
+            <PersistentString
+               value = "subTipModel">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordTipsViewController reloadTipPopViewWithDataSource:title:alertMessage:countDown:contentType:]:YcoreRecordTipsViewController.m">
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordLogic getCellModelOfASR]:YcoreRecordLogic.m">
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordTipTextCollectionViewCell setModel:]:YcoreRecordTipTextCollectionViewCell.m">
+      </ContextState>
+      <ContextState
+         contextName = "__57-[YCOHttpManager getPdfFileWithObjectId:success:failure:]_block_invoke:YCOHttpManager.m">
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreUserManager saveOrUpdateLoginInfo:]:YcoreUserManager.m">
+      </ContextState>
+      <ContextState
+         contextName = "__43-[YcoreLoginViewController loginBtnClicked]_block_invoke:YcoreLoginViewController.m">
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordLogic getCellModelOfPDF]:YcoreRecordLogic.m">
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordLogic sendMessageWithType:]:YcoreRecordLogic.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "isRTC">
+            </PersistentString>
+            <PersistentString
+               value = "self.isRTC">
+            </PersistentString>
+            <PersistentString
+               value = "YcoreIMMessageType">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreTransactionListViewController reload]:YcoreTransactionListViewController.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "self.transactionViewModel">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "-[YcorePDFView calculateMaximumContentOffset]:YcorePDFView.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "self.pdfView.frame.size.height">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "-[YCOHttpManager createHttpRequestWith:method:parameters:encoding:headers:]:YCOHttpManager.m">
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordTipPDFCollectionViewCell setModel:]:YcoreRecordTipPDFCollectionViewCell.m">
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordTipPDFCollectionViewCell updateIsScrollBottomWithContentSize:offset:]:YcoreRecordTipPDFCollectionViewCell.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "self.isScrollBottom">
+            </PersistentString>
+            <PersistentString
+               value = "self.pdfView">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "__70-[YcoreRecordLogic getListViewSectionModelFromNetWithType:completion:]_block_invoke:YcoreRecordLogic.m">
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreTransactionInfoViewController dealRequestInfo:]:YcoreTransactionInfoViewController.m">
+      </ContextState>
+      <ContextState
+         contextName = "__60-[YCOHttpManager loginWithAccount:password:success:failure:]_block_invoke_2:YCOHttpManager.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "((NSHTTPURLResponse *)response).allHeaderFields">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "__59-[YcoreGetInsuranceRequest getInsuranceListWithCompletion:]_block_invoke:YcoreGetInsuranceRequest.m">
+      </ContextState>
+      <ContextState
+         contextName = "__37-[YcoreOpenUrlManager handleOpenURL:]_block_invoke:YcoreOpenUrlManager.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "[YcoreUserManager sharedInstance].isLogin">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordLogic updateSubTipModelChoose]:YcoreRecordLogic.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "[self.tipManager isLastSubTipOfAll]">
+            </PersistentString>
+            <PersistentString
+               value = "self.isSkiping">
+            </PersistentString>
+            <PersistentString
+               value = "self.isRerecord">
+            </PersistentString>
+            <PersistentString
+               value = "[self.tipManager isCompletedOfCurrentSubTipModel]">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "-[YCOHttpManager dealResponse:successCode:data:error:success:failureContainResponse:]:YCOHttpManager.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "res.statusCode">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "__48-[YcoreRecordLogic getSpeechContent:completion:]_block_invoke:YcoreRecordLogic.m">
+      </ContextState>
+      <ContextState
+         contextName = "__48-[YcoreReadyRecordViewController getShowAddress]_block_invoke:YcoreReadyRecordViewController.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "responseObject[YcoreResponseContentKey]">
+            </PersistentString>
+            <PersistentString
+               value = "[YcoreUserManager sharedInstance].isShowAddress">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordLogic getDataSourceOfPopView]:YcoreRecordLogic.m">
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordLogic getCellModelOfSignBoard]:YcoreRecordLogic.m">
+      </ContextState>
+      <ContextState
+         contextName = "-[YcorePDFView observeValueForKeyPath:ofObject:change:context:]:YcorePDFView.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "self.fistPageOffsetY">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreSettingHeaderView setupView]:YcoreSettingHeaderView.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "[YcoreUserManager sharedInstance].agentName">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreReadyRecordViewController pushRecordVC]:YcoreReadyRecordViewController.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "[YcoreTransactionDAO getTransactionById:weakself.transactionId]">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordViewController viewDidLoad]:YcoreRecordViewController.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "[YcoreTransactionDAO getTransactionById:self.transactionId]">
+            </PersistentString>
+            <PersistentString
+               value = "[YcoreUserManager sharedInstance]">
+            </PersistentString>
+            <PersistentString
+               value = "[YcoreTransactionDAO getTransactionById:weakself.transactionId]">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+      <ContextState
+         contextName = "-[YcoreRecordLogic getListViewSectionModelWithType:]:YcoreRecordLogic.m">
+         <PersistentStrings>
+            <PersistentString
+               value = "self.tipManager">
+            </PersistentString>
+         </PersistentStrings>
+      </ContextState>
+   </ContextStates>
+</VariablesViewState>

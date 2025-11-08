@@ -1,0 +1,754 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BB9B59EE4766C0CE5CE1A0E7 /* Pods_Demo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4B2EF2FDC5604395699E12F3 /* Pods_Demo.framework */; };
+		DE1C767326281CB3009C7B61 /* YcoreRecordSDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DE1C765F26281C82009C7B61 /* YcoreRecordSDK.framework */; };
+		DE1C767426281CB3009C7B61 /* YcoreRecordSDK.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = DE1C765F26281C82009C7B61 /* YcoreRecordSDK.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		DE1DCAB2260C6AD90093106B /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = DE1DCAB1260C6AD90093106B /* AppDelegate.m */; };
+		DE1DCABD260C6ADB0093106B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DE1DCABC260C6ADB0093106B /* Assets.xcassets */; };
+		DE1DCAC0260C6ADB0093106B /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = DE1DCABE260C6ADB0093106B /* LaunchScreen.storyboard */; };
+		DE1DCAC3260C6ADB0093106B /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = DE1DCAC2260C6ADB0093106B /* main.m */; };
+		DE1DCACD260C6ADB0093106B /* DemoTests.m in Sources */ = {isa = PBXBuildFile; fileRef = DE1DCACC260C6ADB0093106B /* DemoTests.m */; };
+		DE1DCAD8260C6ADB0093106B /* DemoUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = DE1DCAD7260C6ADB0093106B /* DemoUITests.m */; };
+		DE26A27826356F6300F4DFA6 /* tips.json in Resources */ = {isa = PBXBuildFile; fileRef = DE26A27726356F6300F4DFA6 /* tips.json */; };
+		DE330B5F262D89D500A4764D /* AipBase.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DE330B55262D88BC00A4764D /* AipBase.framework */; };
+		DE330B60262D89D500A4764D /* AipBase.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = DE330B55262D88BC00A4764D /* AipBase.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		DE330B63262D89DD00A4764D /* AipOcrSdk.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DE330B51262D88BC00A4764D /* AipOcrSdk.framework */; };
+		DE330B64262D89DD00A4764D /* AipOcrSdk.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = DE330B51262D88BC00A4764D /* AipOcrSdk.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		DE330B65262D89E000A4764D /* IdcardQuality.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DE330B56262D88BC00A4764D /* IdcardQuality.framework */; };
+		DE330B66262D89E000A4764D /* IdcardQuality.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = DE330B56262D88BC00A4764D /* IdcardQuality.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		DE330B7D262D97A400A4764D /* YcoreResourceBundle.bundle in Resources */ = {isa = PBXBuildFile; fileRef = DE330B7C262D97A400A4764D /* YcoreResourceBundle.bundle */; };
+		DE3C198E2AF884120007C647 /* QCloudTTS.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DE3C198C2AF884120007C647 /* QCloudTTS.framework */; };
+		DE3C19932AF88AE00007C647 /* QCloudRealTime.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DE3C19922AF88AE00007C647 /* QCloudRealTime.framework */; };
+		DE401DC526B3EAE200B99784 /* sample.pdf in Resources */ = {isa = PBXBuildFile; fileRef = DE401DC426B3EAE200B99784 /* sample.pdf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		DE1DCAC9260C6ADB0093106B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DE1DCAA5260C6AD90093106B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DE1DCAAC260C6AD90093106B;
+			remoteInfo = Demo;
+		};
+		DE1DCAD4260C6ADB0093106B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DE1DCAA5260C6AD90093106B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DE1DCAAC260C6AD90093106B;
+			remoteInfo = Demo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		DE1C767526281CB3009C7B61 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				DE330B60262D89D500A4764D /* AipBase.framework in Embed Frameworks */,
+				DE1C767426281CB3009C7B61 /* YcoreRecordSDK.framework in Embed Frameworks */,
+				DE330B64262D89DD00A4764D /* AipOcrSdk.framework in Embed Frameworks */,
+				DE330B66262D89E000A4764D /* IdcardQuality.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1316578E49F6D70CA32C6694 /* Pods-Demo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Demo.release.xcconfig"; path = "Target Support Files/Pods-Demo/Pods-Demo.release.xcconfig"; sourceTree = "<group>"; };
+		4B2EF2FDC5604395699E12F3 /* Pods_Demo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Demo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE1C765F26281C82009C7B61 /* YcoreRecordSDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = YcoreRecordSDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE1DCAAD260C6AD90093106B /* 东营视频双录2.0.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "东营视频双录2.0.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE1DCAB0260C6AD90093106B /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		DE1DCAB1260C6AD90093106B /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		DE1DCABC260C6ADB0093106B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DE1DCABF260C6ADB0093106B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		DE1DCAC1260C6ADB0093106B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DE1DCAC2260C6ADB0093106B /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		DE1DCAC8260C6ADB0093106B /* DemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE1DCACC260C6ADB0093106B /* DemoTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DemoTests.m; sourceTree = "<group>"; };
+		DE1DCACE260C6ADB0093106B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DE1DCAD3260C6ADB0093106B /* DemoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE1DCAD7260C6ADB0093106B /* DemoUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DemoUITests.m; sourceTree = "<group>"; };
+		DE1DCAD9260C6ADB0093106B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DE26A27726356F6300F4DFA6 /* tips.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = tips.json; sourceTree = "<group>"; };
+		DE330B51262D88BC00A4764D /* AipOcrSdk.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = AipOcrSdk.framework; sourceTree = "<group>"; };
+		DE330B55262D88BC00A4764D /* AipBase.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = AipBase.framework; sourceTree = "<group>"; };
+		DE330B56262D88BC00A4764D /* IdcardQuality.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = IdcardQuality.framework; sourceTree = "<group>"; };
+		DE330B7C262D97A400A4764D /* YcoreResourceBundle.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = YcoreResourceBundle.bundle; sourceTree = "<group>"; };
+		DE3C198C2AF884120007C647 /* QCloudTTS.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = QCloudTTS.framework; sourceTree = "<group>"; };
+		DE3C19922AF88AE00007C647 /* QCloudRealTime.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = QCloudRealTime.framework; sourceTree = "<group>"; };
+		DE3D126D26C4E75700657373 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/LaunchScreen.strings"; sourceTree = "<group>"; };
+		DE401DC426B3EAE200B99784 /* sample.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = sample.pdf; sourceTree = "<group>"; };
+		DEFAD2522636CFF40080DAFC /* Demo.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Demo.entitlements; sourceTree = "<group>"; };
+		E33252078C1650D9C1CF826B /* Pods-Demo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Demo.debug.xcconfig"; path = "Target Support Files/Pods-Demo/Pods-Demo.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DE1DCAAA260C6AD90093106B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB9B59EE4766C0CE5CE1A0E7 /* Pods_Demo.framework in Frameworks */,
+				DE330B5F262D89D500A4764D /* AipBase.framework in Frameworks */,
+				DE3C198E2AF884120007C647 /* QCloudTTS.framework in Frameworks */,
+				DE3C19932AF88AE00007C647 /* QCloudRealTime.framework in Frameworks */,
+				DE1C767326281CB3009C7B61 /* YcoreRecordSDK.framework in Frameworks */,
+				DE330B63262D89DD00A4764D /* AipOcrSdk.framework in Frameworks */,
+				DE330B65262D89E000A4764D /* IdcardQuality.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE1DCAC5260C6ADB0093106B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE1DCAD0260C6ADB0093106B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8CECE40CAEC1F330FD8A0520 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				DE1C765F26281C82009C7B61 /* YcoreRecordSDK.framework */,
+				4B2EF2FDC5604395699E12F3 /* Pods_Demo.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AAC77108A5B22E176296189A /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				E33252078C1650D9C1CF826B /* Pods-Demo.debug.xcconfig */,
+				1316578E49F6D70CA32C6694 /* Pods-Demo.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		DE1DCAA4260C6AD90093106B = {
+			isa = PBXGroup;
+			children = (
+				DE1DCAAF260C6AD90093106B /* Demo */,
+				DE1DCACB260C6ADB0093106B /* DemoTests */,
+				DE1DCAD6260C6ADB0093106B /* DemoUITests */,
+				DE1DCAAE260C6AD90093106B /* Products */,
+				AAC77108A5B22E176296189A /* Pods */,
+				8CECE40CAEC1F330FD8A0520 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		DE1DCAAE260C6AD90093106B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DE1DCAAD260C6AD90093106B /* 东营视频双录2.0.app */,
+				DE1DCAC8260C6ADB0093106B /* DemoTests.xctest */,
+				DE1DCAD3260C6ADB0093106B /* DemoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DE1DCAAF260C6AD90093106B /* Demo */ = {
+			isa = PBXGroup;
+			children = (
+				DEFAD2522636CFF40080DAFC /* Demo.entitlements */,
+				DE401DC426B3EAE200B99784 /* sample.pdf */,
+				DE26A27726356F6300F4DFA6 /* tips.json */,
+				DE330B7C262D97A400A4764D /* YcoreResourceBundle.bundle */,
+				DE330B50262D88BC00A4764D /* SDK */,
+				DE1DCAB0260C6AD90093106B /* AppDelegate.h */,
+				DE1DCAB1260C6AD90093106B /* AppDelegate.m */,
+				DE1DCABC260C6ADB0093106B /* Assets.xcassets */,
+				DE1DCABE260C6ADB0093106B /* LaunchScreen.storyboard */,
+				DE1DCAC1260C6ADB0093106B /* Info.plist */,
+				DE1DCAC2260C6ADB0093106B /* main.m */,
+			);
+			path = Demo;
+			sourceTree = "<group>";
+		};
+		DE1DCACB260C6ADB0093106B /* DemoTests */ = {
+			isa = PBXGroup;
+			children = (
+				DE1DCACC260C6ADB0093106B /* DemoTests.m */,
+				DE1DCACE260C6ADB0093106B /* Info.plist */,
+			);
+			path = DemoTests;
+			sourceTree = "<group>";
+		};
+		DE1DCAD6260C6ADB0093106B /* DemoUITests */ = {
+			isa = PBXGroup;
+			children = (
+				DE1DCAD7260C6ADB0093106B /* DemoUITests.m */,
+				DE1DCAD9260C6ADB0093106B /* Info.plist */,
+			);
+			path = DemoUITests;
+			sourceTree = "<group>";
+		};
+		DE2EBA0F26DC6D6E00C95825 /* QCloudSDK */ = {
+			isa = PBXGroup;
+			children = (
+				DE3C19922AF88AE00007C647 /* QCloudRealTime.framework */,
+				DE3C198C2AF884120007C647 /* QCloudTTS.framework */,
+			);
+			path = QCloudSDK;
+			sourceTree = "<group>";
+		};
+		DE330B50262D88BC00A4764D /* SDK */ = {
+			isa = PBXGroup;
+			children = (
+				DE2EBA0F26DC6D6E00C95825 /* QCloudSDK */,
+				DE330B51262D88BC00A4764D /* AipOcrSdk.framework */,
+				DE330B55262D88BC00A4764D /* AipBase.framework */,
+				DE330B56262D88BC00A4764D /* IdcardQuality.framework */,
+			);
+			path = SDK;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DE1DCAAC260C6AD90093106B /* Demo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE1DCADC260C6ADB0093106B /* Build configuration list for PBXNativeTarget "Demo" */;
+			buildPhases = (
+				3FD2410C89E4E23A541C5EBC /* [CP] Check Pods Manifest.lock */,
+				DE1DCAA9260C6AD90093106B /* Sources */,
+				DE1DCAAA260C6AD90093106B /* Frameworks */,
+				DE1DCAAB260C6AD90093106B /* Resources */,
+				DE1C767526281CB3009C7B61 /* Embed Frameworks */,
+				B34B80D2DFD3C9DFD468E227 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Demo;
+			productName = Demo;
+			productReference = DE1DCAAD260C6AD90093106B /* 东营视频双录2.0.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DE1DCAC7260C6ADB0093106B /* DemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE1DCADF260C6ADB0093106B /* Build configuration list for PBXNativeTarget "DemoTests" */;
+			buildPhases = (
+				DE1DCAC4260C6ADB0093106B /* Sources */,
+				DE1DCAC5260C6ADB0093106B /* Frameworks */,
+				DE1DCAC6260C6ADB0093106B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DE1DCACA260C6ADB0093106B /* PBXTargetDependency */,
+			);
+			name = DemoTests;
+			productName = DemoTests;
+			productReference = DE1DCAC8260C6ADB0093106B /* DemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DE1DCAD2260C6ADB0093106B /* DemoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE1DCAE2260C6ADB0093106B /* Build configuration list for PBXNativeTarget "DemoUITests" */;
+			buildPhases = (
+				DE1DCACF260C6ADB0093106B /* Sources */,
+				DE1DCAD0260C6ADB0093106B /* Frameworks */,
+				DE1DCAD1260C6ADB0093106B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DE1DCAD5260C6ADB0093106B /* PBXTargetDependency */,
+			);
+			name = DemoUITests;
+			productName = DemoUITests;
+			productReference = DE1DCAD3260C6ADB0093106B /* DemoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DE1DCAA5260C6AD90093106B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1240;
+				TargetAttributes = {
+					DE1DCAAC260C6AD90093106B = {
+						CreatedOnToolsVersion = 12.4;
+					};
+					DE1DCAC7260C6ADB0093106B = {
+						CreatedOnToolsVersion = 12.4;
+						TestTargetID = DE1DCAAC260C6AD90093106B;
+					};
+					DE1DCAD2260C6ADB0093106B = {
+						CreatedOnToolsVersion = 12.4;
+						TestTargetID = DE1DCAAC260C6AD90093106B;
+					};
+				};
+			};
+			buildConfigurationList = DE1DCAA8260C6AD90093106B /* Build configuration list for PBXProject "Demo" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = DE1DCAA4260C6AD90093106B;
+			productRefGroup = DE1DCAAE260C6AD90093106B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DE1DCAAC260C6AD90093106B /* Demo */,
+				DE1DCAC7260C6ADB0093106B /* DemoTests */,
+				DE1DCAD2260C6ADB0093106B /* DemoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DE1DCAAB260C6AD90093106B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE330B7D262D97A400A4764D /* YcoreResourceBundle.bundle in Resources */,
+				DE26A27826356F6300F4DFA6 /* tips.json in Resources */,
+				DE1DCAC0260C6ADB0093106B /* LaunchScreen.storyboard in Resources */,
+				DE1DCABD260C6ADB0093106B /* Assets.xcassets in Resources */,
+				DE401DC526B3EAE200B99784 /* sample.pdf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE1DCAC6260C6ADB0093106B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE1DCAD1260C6ADB0093106B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		3FD2410C89E4E23A541C5EBC /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Demo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		B34B80D2DFD3C9DFD468E227 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Demo/Pods-Demo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Demo/Pods-Demo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Demo/Pods-Demo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DE1DCAA9260C6AD90093106B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE1DCAB2260C6AD90093106B /* AppDelegate.m in Sources */,
+				DE1DCAC3260C6ADB0093106B /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE1DCAC4260C6ADB0093106B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE1DCACD260C6ADB0093106B /* DemoTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE1DCACF260C6ADB0093106B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE1DCAD8260C6ADB0093106B /* DemoUITests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DE1DCACA260C6ADB0093106B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DE1DCAAC260C6AD90093106B /* Demo */;
+			targetProxy = DE1DCAC9260C6ADB0093106B /* PBXContainerItemProxy */;
+		};
+		DE1DCAD5260C6ADB0093106B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DE1DCAAC260C6AD90093106B /* Demo */;
+			targetProxy = DE1DCAD4260C6ADB0093106B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		DE1DCABE260C6ADB0093106B /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				DE1DCABF260C6ADB0093106B /* Base */,
+				DE3D126D26C4E75700657373 /* zh-Hans */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		DE1DCADA260C6ADB0093106B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_BITCODE = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		DE1DCADB260C6ADB0093106B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_BITCODE = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DE1DCADD260C6ADB0093106B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E33252078C1650D9C1CF826B /* Pods-Demo.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Demo/Demo.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 9383VHRDZ8;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Demo/SDK",
+					"$(PROJECT_DIR)/Demo/SDK/QCloudSDK",
+				);
+				INFOPLIST_FILE = Demo/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "东营视频双录2.0";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Demo/SDK/QCloudSDK",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.goeasy.kit;
+				PRODUCT_NAME = "东营视频双录2.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_WORKSPACE = NO;
+			};
+			name = Debug;
+		};
+		DE1DCADE260C6ADB0093106B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1316578E49F6D70CA32C6694 /* Pods-Demo.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Demo/Demo.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 57G9LY73BB;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Demo/SDK",
+					"$(PROJECT_DIR)/Demo/SDK/QCloudSDK",
+				);
+				INFOPLIST_FILE = Demo/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "东营视频双录2.0";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/Demo/SDK/QCloudSDK",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dybanck.collect.uat;
+				PRODUCT_NAME = "东营视频双录2.0";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_WORKSPACE = NO;
+			};
+			name = Release;
+		};
+		DE1DCAE0260C6ADB0093106B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = N6A3Y75VD4;
+				INFOPLIST_FILE = DemoTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ycore.DemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Demo.app/Demo";
+			};
+			name = Debug;
+		};
+		DE1DCAE1260C6ADB0093106B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = N6A3Y75VD4;
+				INFOPLIST_FILE = DemoTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ycore.DemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Demo.app/Demo";
+			};
+			name = Release;
+		};
+		DE1DCAE3260C6ADB0093106B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = N6A3Y75VD4;
+				INFOPLIST_FILE = DemoUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ycore.DemoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Demo;
+			};
+			name = Debug;
+		};
+		DE1DCAE4260C6ADB0093106B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = N6A3Y75VD4;
+				INFOPLIST_FILE = DemoUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ycore.DemoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Demo;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DE1DCAA8260C6AD90093106B /* Build configuration list for PBXProject "Demo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE1DCADA260C6ADB0093106B /* Debug */,
+				DE1DCADB260C6ADB0093106B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DE1DCADC260C6ADB0093106B /* Build configuration list for PBXNativeTarget "Demo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE1DCADD260C6ADB0093106B /* Debug */,
+				DE1DCADE260C6ADB0093106B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DE1DCADF260C6ADB0093106B /* Build configuration list for PBXNativeTarget "DemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE1DCAE0260C6ADB0093106B /* Debug */,
+				DE1DCAE1260C6ADB0093106B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DE1DCAE2260C6ADB0093106B /* Build configuration list for PBXNativeTarget "DemoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE1DCAE3260C6ADB0093106B /* Debug */,
+				DE1DCAE4260C6ADB0093106B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DE1DCAA5260C6AD90093106B /* Project object */;
+}

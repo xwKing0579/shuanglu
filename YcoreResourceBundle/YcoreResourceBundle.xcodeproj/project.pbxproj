@@ -1,0 +1,801 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DE11189128A0F05F00701644 /* ycore_network_bad.png in Resources */ = {isa = PBXBuildFile; fileRef = DE11188E28A0F05F00701644 /* ycore_network_bad.png */; };
+		DE11189228A0F05F00701644 /* ycore_network_common.png in Resources */ = {isa = PBXBuildFile; fileRef = DE11188F28A0F05F00701644 /* ycore_network_common.png */; };
+		DE11189328A0F05F00701644 /* ycore_network_good.png in Resources */ = {isa = PBXBuildFile; fileRef = DE11189028A0F05F00701644 /* ycore_network_good.png */; };
+		DE186842263698FB002BBDF0 /* ycore_video_default_thumb.png in Resources */ = {isa = PBXBuildFile; fileRef = DE186841263698FB002BBDF0 /* ycore_video_default_thumb.png */; };
+		DE1B20F52648D6B9002B2AE6 /* ycore_in_fullscreen@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1B20F32648D6B9002B2AE6 /* ycore_in_fullscreen@2x.png */; };
+		DE1B20F62648D6B9002B2AE6 /* ycore_out_fullscreen@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1B20F42648D6B9002B2AE6 /* ycore_out_fullscreen@2x.png */; };
+		DE1C761526281C29009C7B61 /* ycore_tabBar_setting@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75CC26281C22009C7B61 /* ycore_tabBar_setting@3x.png */; };
+		DE1C761626281C29009C7B61 /* ycore_record.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75CD26281C22009C7B61 /* ycore_record.png */; };
+		DE1C761726281C29009C7B61 /* ycore_tabBar_rejected_selected@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75CE26281C22009C7B61 /* ycore_tabBar_rejected_selected@3x.png */; };
+		DE1C761826281C29009C7B61 /* ycore_setting_question.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75CF26281C22009C7B61 /* ycore_setting_question.png */; };
+		DE1C761926281C29009C7B61 /* ycore_tabBar_setting@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75D026281C22009C7B61 /* ycore_tabBar_setting@2x.png */; };
+		DE1C761A26281C29009C7B61 /* ycore_error.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75D126281C22009C7B61 /* ycore_error.png */; };
+		DE1C761B26281C29009C7B61 /* ycore_setting_update.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75D226281C23009C7B61 /* ycore_setting_update.png */; };
+		DE1C761C26281C29009C7B61 /* ycore_media_start_record.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75D326281C23009C7B61 /* ycore_media_start_record.png */; };
+		DE1C761D26281C29009C7B61 /* ycore_record_sign.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75D426281C23009C7B61 /* ycore_record_sign.png */; };
+		DE1C761E26281C29009C7B61 /* ycore_speech_recognition_doing.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75D526281C23009C7B61 /* ycore_speech_recognition_doing.png */; };
+		DE1C761F26281C29009C7B61 /* ycore_tabBar_rejected@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75D626281C23009C7B61 /* ycore_tabBar_rejected@3x.png */; };
+		DE1C762026281C29009C7B61 /* ycore_tabBar_home@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75D726281C23009C7B61 /* ycore_tabBar_home@2x.png */; };
+		DE1C762126281C29009C7B61 /* ycore_list_header_adorn.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75D826281C23009C7B61 /* ycore_list_header_adorn.png */; };
+		DE1C762226281C29009C7B61 /* ycore_record_reject_season.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75D926281C23009C7B61 /* ycore_record_reject_season.png */; };
+		DE1C762326281C29009C7B61 /* ycore_default_portrait.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75DA26281C23009C7B61 /* ycore_default_portrait.png */; };
+		DE1C762426281C29009C7B61 /* ycore_tabBar_home_selected@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75DB26281C23009C7B61 /* ycore_tabBar_home_selected@2x.png */; };
+		DE1C762526281C29009C7B61 /* ycore_tabBar_rejected_selected@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75DC26281C24009C7B61 /* ycore_tabBar_rejected_selected@2x.png */; };
+		DE1C762626281C29009C7B61 /* ycore_record_voice_play_check_red.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75DD26281C24009C7B61 /* ycore_record_voice_play_check_red.png */; };
+		DE1C762726281C29009C7B61 /* ycore_back.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75DE26281C24009C7B61 /* ycore_back.png */; };
+		DE1C762826281C29009C7B61 /* ycore_donut_selected.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75DF26281C24009C7B61 /* ycore_donut_selected.png */; };
+		DE1C762926281C29009C7B61 /* ycore_home_add.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75E026281C24009C7B61 /* ycore_home_add.png */; };
+		DE1C762A26281C29009C7B61 /* ycore_tabBar_setting_selected@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75E126281C24009C7B61 /* ycore_tabBar_setting_selected@2x.png */; };
+		DE1C762B26281C29009C7B61 /* ycore_face_number_bg.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75E226281C24009C7B61 /* ycore_face_number_bg.png */; };
+		DE1C762C26281C29009C7B61 /* ycore_next.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75E326281C24009C7B61 /* ycore_next.png */; };
+		DE1C762D26281C29009C7B61 /* ycore_record_voice_play_check.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75E426281C24009C7B61 /* ycore_record_voice_play_check.png */; };
+		DE1C762E26281C29009C7B61 /* ycore_setting_wifi.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75E526281C24009C7B61 /* ycore_setting_wifi.png */; };
+		DE1C762F26281C29009C7B61 /* ycore_record_pop_pause.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75E626281C24009C7B61 /* ycore_record_pop_pause.png */; };
+		DE1C763026281C29009C7B61 /* ycore_home_banner.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75E726281C24009C7B61 /* ycore_home_banner.png */; };
+		DE1C763126281C29009C7B61 /* ycore_setting_voice_role.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75E826281C25009C7B61 /* ycore_setting_voice_role.png */; };
+		DE1C763226281C29009C7B61 /* ycore_record_pop_close_white.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75E926281C25009C7B61 /* ycore_record_pop_close_white.png */; };
+		DE1C763326281C29009C7B61 /* ycore_voice_pause.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75EA26281C25009C7B61 /* ycore_voice_pause.png */; };
+		DE1C763426281C29009C7B61 /* ycore_setting_next.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75EB26281C25009C7B61 /* ycore_setting_next.png */; };
+		DE1C763526281C29009C7B61 /* ycore_asr_loding.gif in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75EC26281C25009C7B61 /* ycore_asr_loding.gif */; };
+		DE1C763626281C29009C7B61 /* ycore_donut.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75ED26281C25009C7B61 /* ycore_donut.png */; };
+		DE1C763726281C29009C7B61 /* ycore_setting_voice_speed.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75EE26281C25009C7B61 /* ycore_setting_voice_speed.png */; };
+		DE1C763826281C29009C7B61 /* ycore_setting_voice_try.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75EF26281C25009C7B61 /* ycore_setting_voice_try.png */; };
+		DE1C763926281C29009C7B61 /* ycore_hud_warning.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75F026281C25009C7B61 /* ycore_hud_warning.png */; };
+		DE1C763A26281C29009C7B61 /* ycore_speech_recognition_fail.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75F126281C25009C7B61 /* ycore_speech_recognition_fail.png */; };
+		DE1C763B26281C29009C7B61 /* ycore_tabBar_uploaded_selected@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75F226281C25009C7B61 /* ycore_tabBar_uploaded_selected@3x.png */; };
+		DE1C763C26281C29009C7B61 /* ycore_login_pwd.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75F326281C26009C7B61 /* ycore_login_pwd.png */; };
+		DE1C763D26281C29009C7B61 /* ycore_record_sound_open.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75F426281C26009C7B61 /* ycore_record_sound_open.png */; };
+		DE1C763E26281C29009C7B61 /* ycore_record_voice_play_unCheck.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75F526281C26009C7B61 /* ycore_record_voice_play_unCheck.png */; };
+		DE1C763F26281C29009C7B61 /* ycore_login_unSecret.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75F626281C26009C7B61 /* ycore_login_unSecret.png */; };
+		DE1C764026281C29009C7B61 /* ycore_detect_fail.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75F726281C26009C7B61 /* ycore_detect_fail.png */; };
+		DE1C764126281C29009C7B61 /* ycore_tabBar_uploaded@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75F826281C26009C7B61 /* ycore_tabBar_uploaded@2x.png */; };
+		DE1C764226281C29009C7B61 /* ycore_voice_play.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75F926281C26009C7B61 /* ycore_voice_play.png */; };
+		DE1C764326281C29009C7B61 /* ycore_login_account.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75FA26281C26009C7B61 /* ycore_login_account.png */; };
+		DE1C764426281C29009C7B61 /* ycore_site_selected.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75FB26281C26009C7B61 /* ycore_site_selected.png */; };
+		DE1C764526281C29009C7B61 /* ycore_hud_success.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75FC26281C26009C7B61 /* ycore_hud_success.png */; };
+		DE1C764626281C29009C7B61 /* ycore_record_camera.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75FD26281C26009C7B61 /* ycore_record_camera.png */; };
+		DE1C764726281C29009C7B61 /* ycore_record_pop_player.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75FE26281C27009C7B61 /* ycore_record_pop_player.png */; };
+		DE1C764826281C29009C7B61 /* ycore_setting_header.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C75FF26281C27009C7B61 /* ycore_setting_header.png */; };
+		DE1C764926281C29009C7B61 /* ycore_record_reject_suggestion.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760026281C27009C7B61 /* ycore_record_reject_suggestion.png */; };
+		DE1C764A26281C29009C7B61 /* ycore_site.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760126281C27009C7B61 /* ycore_site.png */; };
+		DE1C764B26281C29009C7B61 /* ycore_record_sound_close.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760226281C27009C7B61 /* ycore_record_sound_close.png */; };
+		DE1C764C26281C29009C7B61 /* ycore_record_pop_refresh.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760326281C27009C7B61 /* ycore_record_pop_refresh.png */; };
+		DE1C764D26281C29009C7B61 /* ycore_tabBar_rejected@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760426281C27009C7B61 /* ycore_tabBar_rejected@2x.png */; };
+		DE1C764E26281C29009C7B61 /* ycore_tabBar_uploaded@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760526281C27009C7B61 /* ycore_tabBar_uploaded@3x.png */; };
+		DE1C764F26281C29009C7B61 /* ycore_tabBar_setting_selected@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760626281C27009C7B61 /* ycore_tabBar_setting_selected@3x.png */; };
+		DE1C765026281C29009C7B61 /* ycore_login_secret.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760726281C27009C7B61 /* ycore_login_secret.png */; };
+		DE1C765126281C29009C7B61 /* ycore_navi_back@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760826281C28009C7B61 /* ycore_navi_back@3x.png */; };
+		DE1C765226281C29009C7B61 /* ycore_lanuchImage.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760926281C28009C7B61 /* ycore_lanuchImage.png */; };
+		DE1C765326281C29009C7B61 /* ycore_navi_back@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760A26281C28009C7B61 /* ycore_navi_back@2x.png */; };
+		DE1C765426281C29009C7B61 /* ycore_detect_success.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760B26281C28009C7B61 /* ycore_detect_success.png */; };
+		DE1C765526281C29009C7B61 /* ycore_media_video_player.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760C26281C28009C7B61 /* ycore_media_video_player.png */; };
+		DE1C765626281C29009C7B61 /* ycore_logo.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760D26281C28009C7B61 /* ycore_logo.png */; };
+		DE1C765726281C29009C7B61 /* ycore_hud_close.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760E26281C28009C7B61 /* ycore_hud_close.png */; };
+		DE1C765826281C29009C7B61 /* ycore_tabBar_uploaded_selected@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C760F26281C28009C7B61 /* ycore_tabBar_uploaded_selected@2x.png */; };
+		DE1C765926281C29009C7B61 /* ycore_tabBar_home@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C761026281C28009C7B61 /* ycore_tabBar_home@3x.png */; };
+		DE1C765A26281C29009C7B61 /* ycore_record_voice_play_unCheck_red.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C761126281C28009C7B61 /* ycore_record_voice_play_unCheck_red.png */; };
+		DE1C765B26281C29009C7B61 /* ycore_setting_rule.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C761226281C28009C7B61 /* ycore_setting_rule.png */; };
+		DE1C765C26281C29009C7B61 /* ycore_tabBar_home_selected@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C761326281C28009C7B61 /* ycore_tabBar_home_selected@3x.png */; };
+		DE1C765D26281C29009C7B61 /* ycore_login_header.png in Resources */ = {isa = PBXBuildFile; fileRef = DE1C761426281C29009C7B61 /* ycore_login_header.png */; };
+		DE2191E62631626300F87B6A /* ycore_default_page.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2191E52631626300F87B6A /* ycore_default_page.png */; };
+		DE21921C263176AA00F87B6A /* QRCodeScanLine@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE219217263176AA00F87B6A /* QRCodeScanLine@2x.png */; };
+		DE21921D263176AA00F87B6A /* ScanQR3@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE219218263176AA00F87B6A /* ScanQR3@2x.png */; };
+		DE21921E263176AA00F87B6A /* ScanQR1@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE219219263176AA00F87B6A /* ScanQR1@2x.png */; };
+		DE21921F263176AA00F87B6A /* ScanQR4@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE21921A263176AA00F87B6A /* ScanQR4@2x.png */; };
+		DE219220263176AA00F87B6A /* ScanQR2@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE21921B263176AA00F87B6A /* ScanQR2@2x.png */; };
+		DE2E5D812634110700F8A814 /* player_play@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D722634110700F8A814 /* player_play@2x.png */; };
+		DE2E5D822634110800F8A814 /* player_pause@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D732634110700F8A814 /* player_pause@3x.png */; };
+		DE2E5D832634110800F8A814 /* player_back@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D742634110700F8A814 /* player_back@3x.png */; };
+		DE2E5D842634110800F8A814 /* player_back@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D752634110700F8A814 /* player_back@2x.png */; };
+		DE2E5D852634110800F8A814 /* player_pause@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D762634110700F8A814 /* player_pause@2x.png */; };
+		DE2E5D862634110800F8A814 /* player_play@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D772634110700F8A814 /* player_play@3x.png */; };
+		DE2E5D872634110800F8A814 /* player_restart.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D782634110700F8A814 /* player_restart.png */; };
+		DE2E5D882634110800F8A814 /* player_restart@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D792634110700F8A814 /* player_restart@2x.png */; };
+		DE2E5D892634110800F8A814 /* player_restart@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D7A2634110700F8A814 /* player_restart@3x.png */; };
+		DE2E5D8A2634110800F8A814 /* player_slider.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D7B2634110700F8A814 /* player_slider.png */; };
+		DE2E5D8B2634110800F8A814 /* player_pause.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D7C2634110700F8A814 /* player_pause.png */; };
+		DE2E5D8C2634110800F8A814 /* player_slider@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D7D2634110700F8A814 /* player_slider@2x.png */; };
+		DE2E5D8D2634110800F8A814 /* player_bottom_shadow.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D7E2634110700F8A814 /* player_bottom_shadow.png */; };
+		DE2E5D8E2634110800F8A814 /* player_slider@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D7F2634110700F8A814 /* player_slider@3x.png */; };
+		DE2E5D8F2634110800F8A814 /* player_top_shadow.png in Resources */ = {isa = PBXBuildFile; fileRef = DE2E5D802634110700F8A814 /* player_top_shadow.png */; };
+		DE3A0F922696CC24007151C2 /* ycore_record_condition_check.png in Resources */ = {isa = PBXBuildFile; fileRef = DE3A0F902696CC24007151C2 /* ycore_record_condition_check.png */; };
+		DE3A0F932696CC24007151C2 /* ycore_record_condition_unCheck.png in Resources */ = {isa = PBXBuildFile; fileRef = DE3A0F912696CC24007151C2 /* ycore_record_condition_unCheck.png */; };
+		DE3ECED926B24CF500F6D6F2 /* ycore_idcard_recognize_default.png in Resources */ = {isa = PBXBuildFile; fileRef = DE3ECED826B24CF500F6D6F2 /* ycore_idcard_recognize_default.png */; };
+		DE66301027F2A0D000D8CFF9 /* ycore_tts_try_doing.gif in Resources */ = {isa = PBXBuildFile; fileRef = DE66300F27F2A0D000D8CFF9 /* ycore_tts_try_doing.gif */; };
+		DE77F5A92A11FF4200681839 /* ycore_setting_log.png in Resources */ = {isa = PBXBuildFile; fileRef = DE77F5A82A11FF4200681839 /* ycore_setting_log.png */; };
+		DE7E3AF7291B544C0052BC28 /* ycore_login_agreement_unSelected.png in Resources */ = {isa = PBXBuildFile; fileRef = DE7E3AF5291B544C0052BC28 /* ycore_login_agreement_unSelected.png */; };
+		DE7E3AF8291B544C0052BC28 /* ycore_login_agreement_selected.png in Resources */ = {isa = PBXBuildFile; fileRef = DE7E3AF6291B544C0052BC28 /* ycore_login_agreement_selected.png */; };
+		DE96367D293DF43F007499CE /* ycore_setting_version.png in Resources */ = {isa = PBXBuildFile; fileRef = DE96367C293DF43F007499CE /* ycore_setting_version.png */; };
+		DE9C991D2939D7B9005032F2 /* ycore_certificate_camera.png in Resources */ = {isa = PBXBuildFile; fileRef = DE9C991C2939D7B9005032F2 /* ycore_certificate_camera.png */; };
+		DEA4BA77263AB1690087273E /* ycore_idcard_recognize_loading.gif in Resources */ = {isa = PBXBuildFile; fileRef = DEA4BA76263AB1690087273E /* ycore_idcard_recognize_loading.gif */; };
+		DEB60A3629360F5900E1AB35 /* ycore_certificate_camera_id_card_emblem.png in Resources */ = {isa = PBXBuildFile; fileRef = DEB60A3129360F5800E1AB35 /* ycore_certificate_camera_id_card_emblem.png */; };
+		DEB60A3729360F5900E1AB35 /* ycore_certificate_list_acquisition.png in Resources */ = {isa = PBXBuildFile; fileRef = DEB60A3229360F5800E1AB35 /* ycore_certificate_list_acquisition.png */; };
+		DEB60A3829360F5900E1AB35 /* ycore_certificate_list_id_card_emblem.png in Resources */ = {isa = PBXBuildFile; fileRef = DEB60A3329360F5900E1AB35 /* ycore_certificate_list_id_card_emblem.png */; };
+		DEB60A3929360F5900E1AB35 /* ycore_certificate_list_id_card_face.png in Resources */ = {isa = PBXBuildFile; fileRef = DEB60A3429360F5900E1AB35 /* ycore_certificate_list_id_card_face.png */; };
+		DEB60A3A29360F5900E1AB35 /* ycore_certificate__camera_id_card_face.png in Resources */ = {isa = PBXBuildFile; fileRef = DEB60A3529360F5900E1AB35 /* ycore_certificate__camera_id_card_face.png */; };
+		DEB60A3C2936173800E1AB35 /* ycore_setting_certificate_upload.png in Resources */ = {isa = PBXBuildFile; fileRef = DEB60A3B2936173800E1AB35 /* ycore_setting_certificate_upload.png */; };
+		DED9889B281281B1009764A2 /* ycore_record_function_check_question.png in Resources */ = {isa = PBXBuildFile; fileRef = DED98896281281B0009764A2 /* ycore_record_function_check_question.png */; };
+		DED9889C281281B1009764A2 /* ycore_record_function_check_ok.png in Resources */ = {isa = PBXBuildFile; fileRef = DED98897281281B1009764A2 /* ycore_record_function_check_ok.png */; };
+		DED9889D281281B1009764A2 /* ycore_record_function_check_doing.png in Resources */ = {isa = PBXBuildFile; fileRef = DED98898281281B1009764A2 /* ycore_record_function_check_doing.png */; };
+		DED9889E281281B1009764A2 /* ycore_record_function_check_start.png in Resources */ = {isa = PBXBuildFile; fileRef = DED98899281281B1009764A2 /* ycore_record_function_check_start.png */; };
+		DED9889F281281B1009764A2 /* ycore_record_function_check_warning.png in Resources */ = {isa = PBXBuildFile; fileRef = DED9889A281281B1009764A2 /* ycore_record_function_check_warning.png */; };
+		DEDA171829235F1A00BF9262 /* ycore_transaction_list_system.png in Resources */ = {isa = PBXBuildFile; fileRef = DEDA171629235F1900BF9262 /* ycore_transaction_list_system.png */; };
+		DEDA171929235F1A00BF9262 /* ycore_transaction_list_manual.png in Resources */ = {isa = PBXBuildFile; fileRef = DEDA171729235F1A00BF9262 /* ycore_transaction_list_manual.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		DE11188E28A0F05F00701644 /* ycore_network_bad.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_network_bad.png; sourceTree = "<group>"; };
+		DE11188F28A0F05F00701644 /* ycore_network_common.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_network_common.png; sourceTree = "<group>"; };
+		DE11189028A0F05F00701644 /* ycore_network_good.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_network_good.png; sourceTree = "<group>"; };
+		DE186841263698FB002BBDF0 /* ycore_video_default_thumb.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_video_default_thumb.png; sourceTree = "<group>"; };
+		DE1B20F32648D6B9002B2AE6 /* ycore_in_fullscreen@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_in_fullscreen@2x.png"; sourceTree = "<group>"; };
+		DE1B20F42648D6B9002B2AE6 /* ycore_out_fullscreen@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_out_fullscreen@2x.png"; sourceTree = "<group>"; };
+		DE1C75CC26281C22009C7B61 /* ycore_tabBar_setting@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_setting@3x.png"; sourceTree = "<group>"; };
+		DE1C75CD26281C22009C7B61 /* ycore_record.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record.png; sourceTree = "<group>"; };
+		DE1C75CE26281C22009C7B61 /* ycore_tabBar_rejected_selected@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_rejected_selected@3x.png"; sourceTree = "<group>"; };
+		DE1C75CF26281C22009C7B61 /* ycore_setting_question.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_setting_question.png; sourceTree = "<group>"; };
+		DE1C75D026281C22009C7B61 /* ycore_tabBar_setting@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_setting@2x.png"; sourceTree = "<group>"; };
+		DE1C75D126281C22009C7B61 /* ycore_error.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_error.png; sourceTree = "<group>"; };
+		DE1C75D226281C23009C7B61 /* ycore_setting_update.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_setting_update.png; sourceTree = "<group>"; };
+		DE1C75D326281C23009C7B61 /* ycore_media_start_record.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_media_start_record.png; sourceTree = "<group>"; };
+		DE1C75D426281C23009C7B61 /* ycore_record_sign.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_sign.png; sourceTree = "<group>"; };
+		DE1C75D526281C23009C7B61 /* ycore_speech_recognition_doing.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_speech_recognition_doing.png; sourceTree = "<group>"; };
+		DE1C75D626281C23009C7B61 /* ycore_tabBar_rejected@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_rejected@3x.png"; sourceTree = "<group>"; };
+		DE1C75D726281C23009C7B61 /* ycore_tabBar_home@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_home@2x.png"; sourceTree = "<group>"; };
+		DE1C75D826281C23009C7B61 /* ycore_list_header_adorn.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_list_header_adorn.png; sourceTree = "<group>"; };
+		DE1C75D926281C23009C7B61 /* ycore_record_reject_season.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_reject_season.png; sourceTree = "<group>"; };
+		DE1C75DA26281C23009C7B61 /* ycore_default_portrait.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_default_portrait.png; sourceTree = "<group>"; };
+		DE1C75DB26281C23009C7B61 /* ycore_tabBar_home_selected@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_home_selected@2x.png"; sourceTree = "<group>"; };
+		DE1C75DC26281C24009C7B61 /* ycore_tabBar_rejected_selected@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_rejected_selected@2x.png"; sourceTree = "<group>"; };
+		DE1C75DD26281C24009C7B61 /* ycore_record_voice_play_check_red.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_voice_play_check_red.png; sourceTree = "<group>"; };
+		DE1C75DE26281C24009C7B61 /* ycore_back.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_back.png; sourceTree = "<group>"; };
+		DE1C75DF26281C24009C7B61 /* ycore_donut_selected.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_donut_selected.png; sourceTree = "<group>"; };
+		DE1C75E026281C24009C7B61 /* ycore_home_add.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_home_add.png; sourceTree = "<group>"; };
+		DE1C75E126281C24009C7B61 /* ycore_tabBar_setting_selected@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_setting_selected@2x.png"; sourceTree = "<group>"; };
+		DE1C75E226281C24009C7B61 /* ycore_face_number_bg.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_face_number_bg.png; sourceTree = "<group>"; };
+		DE1C75E326281C24009C7B61 /* ycore_next.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_next.png; sourceTree = "<group>"; };
+		DE1C75E426281C24009C7B61 /* ycore_record_voice_play_check.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_voice_play_check.png; sourceTree = "<group>"; };
+		DE1C75E526281C24009C7B61 /* ycore_setting_wifi.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_setting_wifi.png; sourceTree = "<group>"; };
+		DE1C75E626281C24009C7B61 /* ycore_record_pop_pause.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_pop_pause.png; sourceTree = "<group>"; };
+		DE1C75E726281C24009C7B61 /* ycore_home_banner.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_home_banner.png; sourceTree = "<group>"; };
+		DE1C75E826281C25009C7B61 /* ycore_setting_voice_role.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_setting_voice_role.png; sourceTree = "<group>"; };
+		DE1C75E926281C25009C7B61 /* ycore_record_pop_close_white.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_pop_close_white.png; sourceTree = "<group>"; };
+		DE1C75EA26281C25009C7B61 /* ycore_voice_pause.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_voice_pause.png; sourceTree = "<group>"; };
+		DE1C75EB26281C25009C7B61 /* ycore_setting_next.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_setting_next.png; sourceTree = "<group>"; };
+		DE1C75EC26281C25009C7B61 /* ycore_asr_loding.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = ycore_asr_loding.gif; sourceTree = "<group>"; };
+		DE1C75ED26281C25009C7B61 /* ycore_donut.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_donut.png; sourceTree = "<group>"; };
+		DE1C75EE26281C25009C7B61 /* ycore_setting_voice_speed.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_setting_voice_speed.png; sourceTree = "<group>"; };
+		DE1C75EF26281C25009C7B61 /* ycore_setting_voice_try.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_setting_voice_try.png; sourceTree = "<group>"; };
+		DE1C75F026281C25009C7B61 /* ycore_hud_warning.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_hud_warning.png; sourceTree = "<group>"; };
+		DE1C75F126281C25009C7B61 /* ycore_speech_recognition_fail.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_speech_recognition_fail.png; sourceTree = "<group>"; };
+		DE1C75F226281C25009C7B61 /* ycore_tabBar_uploaded_selected@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_uploaded_selected@3x.png"; sourceTree = "<group>"; };
+		DE1C75F326281C26009C7B61 /* ycore_login_pwd.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_login_pwd.png; sourceTree = "<group>"; };
+		DE1C75F426281C26009C7B61 /* ycore_record_sound_open.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_sound_open.png; sourceTree = "<group>"; };
+		DE1C75F526281C26009C7B61 /* ycore_record_voice_play_unCheck.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_voice_play_unCheck.png; sourceTree = "<group>"; };
+		DE1C75F626281C26009C7B61 /* ycore_login_unSecret.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_login_unSecret.png; sourceTree = "<group>"; };
+		DE1C75F726281C26009C7B61 /* ycore_detect_fail.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_detect_fail.png; sourceTree = "<group>"; };
+		DE1C75F826281C26009C7B61 /* ycore_tabBar_uploaded@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_uploaded@2x.png"; sourceTree = "<group>"; };
+		DE1C75F926281C26009C7B61 /* ycore_voice_play.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_voice_play.png; sourceTree = "<group>"; };
+		DE1C75FA26281C26009C7B61 /* ycore_login_account.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_login_account.png; sourceTree = "<group>"; };
+		DE1C75FB26281C26009C7B61 /* ycore_site_selected.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_site_selected.png; sourceTree = "<group>"; };
+		DE1C75FC26281C26009C7B61 /* ycore_hud_success.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_hud_success.png; sourceTree = "<group>"; };
+		DE1C75FD26281C26009C7B61 /* ycore_record_camera.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_camera.png; sourceTree = "<group>"; };
+		DE1C75FE26281C27009C7B61 /* ycore_record_pop_player.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_pop_player.png; sourceTree = "<group>"; };
+		DE1C75FF26281C27009C7B61 /* ycore_setting_header.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_setting_header.png; sourceTree = "<group>"; };
+		DE1C760026281C27009C7B61 /* ycore_record_reject_suggestion.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_reject_suggestion.png; sourceTree = "<group>"; };
+		DE1C760126281C27009C7B61 /* ycore_site.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_site.png; sourceTree = "<group>"; };
+		DE1C760226281C27009C7B61 /* ycore_record_sound_close.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_sound_close.png; sourceTree = "<group>"; };
+		DE1C760326281C27009C7B61 /* ycore_record_pop_refresh.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_pop_refresh.png; sourceTree = "<group>"; };
+		DE1C760426281C27009C7B61 /* ycore_tabBar_rejected@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_rejected@2x.png"; sourceTree = "<group>"; };
+		DE1C760526281C27009C7B61 /* ycore_tabBar_uploaded@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_uploaded@3x.png"; sourceTree = "<group>"; };
+		DE1C760626281C27009C7B61 /* ycore_tabBar_setting_selected@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_setting_selected@3x.png"; sourceTree = "<group>"; };
+		DE1C760726281C27009C7B61 /* ycore_login_secret.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_login_secret.png; sourceTree = "<group>"; };
+		DE1C760826281C28009C7B61 /* ycore_navi_back@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_navi_back@3x.png"; sourceTree = "<group>"; };
+		DE1C760926281C28009C7B61 /* ycore_lanuchImage.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_lanuchImage.png; sourceTree = "<group>"; };
+		DE1C760A26281C28009C7B61 /* ycore_navi_back@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_navi_back@2x.png"; sourceTree = "<group>"; };
+		DE1C760B26281C28009C7B61 /* ycore_detect_success.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_detect_success.png; sourceTree = "<group>"; };
+		DE1C760C26281C28009C7B61 /* ycore_media_video_player.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_media_video_player.png; sourceTree = "<group>"; };
+		DE1C760D26281C28009C7B61 /* ycore_logo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_logo.png; sourceTree = "<group>"; };
+		DE1C760E26281C28009C7B61 /* ycore_hud_close.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_hud_close.png; sourceTree = "<group>"; };
+		DE1C760F26281C28009C7B61 /* ycore_tabBar_uploaded_selected@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_uploaded_selected@2x.png"; sourceTree = "<group>"; };
+		DE1C761026281C28009C7B61 /* ycore_tabBar_home@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_home@3x.png"; sourceTree = "<group>"; };
+		DE1C761126281C28009C7B61 /* ycore_record_voice_play_unCheck_red.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_voice_play_unCheck_red.png; sourceTree = "<group>"; };
+		DE1C761226281C28009C7B61 /* ycore_setting_rule.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_setting_rule.png; sourceTree = "<group>"; };
+		DE1C761326281C28009C7B61 /* ycore_tabBar_home_selected@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ycore_tabBar_home_selected@3x.png"; sourceTree = "<group>"; };
+		DE1C761426281C29009C7B61 /* ycore_login_header.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_login_header.png; sourceTree = "<group>"; };
+		DE1DCB2A260C6B8A0093106B /* YcoreResourceBundle.bundle */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = YcoreResourceBundle.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		DE1DCB2D260C6B8A0093106B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DE2191E52631626300F87B6A /* ycore_default_page.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_default_page.png; sourceTree = "<group>"; };
+		DE219217263176AA00F87B6A /* QRCodeScanLine@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "QRCodeScanLine@2x.png"; sourceTree = "<group>"; };
+		DE219218263176AA00F87B6A /* ScanQR3@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ScanQR3@2x.png"; sourceTree = "<group>"; };
+		DE219219263176AA00F87B6A /* ScanQR1@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ScanQR1@2x.png"; sourceTree = "<group>"; };
+		DE21921A263176AA00F87B6A /* ScanQR4@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ScanQR4@2x.png"; sourceTree = "<group>"; };
+		DE21921B263176AA00F87B6A /* ScanQR2@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "ScanQR2@2x.png"; sourceTree = "<group>"; };
+		DE2E5D722634110700F8A814 /* player_play@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "player_play@2x.png"; sourceTree = "<group>"; };
+		DE2E5D732634110700F8A814 /* player_pause@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "player_pause@3x.png"; sourceTree = "<group>"; };
+		DE2E5D742634110700F8A814 /* player_back@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "player_back@3x.png"; sourceTree = "<group>"; };
+		DE2E5D752634110700F8A814 /* player_back@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "player_back@2x.png"; sourceTree = "<group>"; };
+		DE2E5D762634110700F8A814 /* player_pause@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "player_pause@2x.png"; sourceTree = "<group>"; };
+		DE2E5D772634110700F8A814 /* player_play@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "player_play@3x.png"; sourceTree = "<group>"; };
+		DE2E5D782634110700F8A814 /* player_restart.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = player_restart.png; sourceTree = "<group>"; };
+		DE2E5D792634110700F8A814 /* player_restart@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "player_restart@2x.png"; sourceTree = "<group>"; };
+		DE2E5D7A2634110700F8A814 /* player_restart@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "player_restart@3x.png"; sourceTree = "<group>"; };
+		DE2E5D7B2634110700F8A814 /* player_slider.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = player_slider.png; sourceTree = "<group>"; };
+		DE2E5D7C2634110700F8A814 /* player_pause.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = player_pause.png; sourceTree = "<group>"; };
+		DE2E5D7D2634110700F8A814 /* player_slider@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "player_slider@2x.png"; sourceTree = "<group>"; };
+		DE2E5D7E2634110700F8A814 /* player_bottom_shadow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = player_bottom_shadow.png; sourceTree = "<group>"; };
+		DE2E5D7F2634110700F8A814 /* player_slider@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "player_slider@3x.png"; sourceTree = "<group>"; };
+		DE2E5D802634110700F8A814 /* player_top_shadow.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = player_top_shadow.png; sourceTree = "<group>"; };
+		DE3A0F902696CC24007151C2 /* ycore_record_condition_check.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_condition_check.png; sourceTree = "<group>"; };
+		DE3A0F912696CC24007151C2 /* ycore_record_condition_unCheck.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_condition_unCheck.png; sourceTree = "<group>"; };
+		DE3ECED826B24CF500F6D6F2 /* ycore_idcard_recognize_default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_idcard_recognize_default.png; sourceTree = "<group>"; };
+		DE66300F27F2A0D000D8CFF9 /* ycore_tts_try_doing.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = ycore_tts_try_doing.gif; sourceTree = "<group>"; };
+		DE77F5A82A11FF4200681839 /* ycore_setting_log.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_setting_log.png; sourceTree = "<group>"; };
+		DE7E3AF5291B544C0052BC28 /* ycore_login_agreement_unSelected.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_login_agreement_unSelected.png; sourceTree = "<group>"; };
+		DE7E3AF6291B544C0052BC28 /* ycore_login_agreement_selected.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_login_agreement_selected.png; sourceTree = "<group>"; };
+		DE96367C293DF43F007499CE /* ycore_setting_version.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_setting_version.png; sourceTree = "<group>"; };
+		DE9C991C2939D7B9005032F2 /* ycore_certificate_camera.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_certificate_camera.png; sourceTree = "<group>"; };
+		DEA4BA76263AB1690087273E /* ycore_idcard_recognize_loading.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = ycore_idcard_recognize_loading.gif; sourceTree = "<group>"; };
+		DEB60A3129360F5800E1AB35 /* ycore_certificate_camera_id_card_emblem.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_certificate_camera_id_card_emblem.png; sourceTree = "<group>"; };
+		DEB60A3229360F5800E1AB35 /* ycore_certificate_list_acquisition.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_certificate_list_acquisition.png; sourceTree = "<group>"; };
+		DEB60A3329360F5900E1AB35 /* ycore_certificate_list_id_card_emblem.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_certificate_list_id_card_emblem.png; sourceTree = "<group>"; };
+		DEB60A3429360F5900E1AB35 /* ycore_certificate_list_id_card_face.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_certificate_list_id_card_face.png; sourceTree = "<group>"; };
+		DEB60A3529360F5900E1AB35 /* ycore_certificate__camera_id_card_face.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_certificate__camera_id_card_face.png; sourceTree = "<group>"; };
+		DEB60A3B2936173800E1AB35 /* ycore_setting_certificate_upload.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_setting_certificate_upload.png; sourceTree = "<group>"; };
+		DED98896281281B0009764A2 /* ycore_record_function_check_question.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_function_check_question.png; sourceTree = "<group>"; };
+		DED98897281281B1009764A2 /* ycore_record_function_check_ok.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_function_check_ok.png; sourceTree = "<group>"; };
+		DED98898281281B1009764A2 /* ycore_record_function_check_doing.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_function_check_doing.png; sourceTree = "<group>"; };
+		DED98899281281B1009764A2 /* ycore_record_function_check_start.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_function_check_start.png; sourceTree = "<group>"; };
+		DED9889A281281B1009764A2 /* ycore_record_function_check_warning.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_record_function_check_warning.png; sourceTree = "<group>"; };
+		DEDA171629235F1900BF9262 /* ycore_transaction_list_system.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_transaction_list_system.png; sourceTree = "<group>"; };
+		DEDA171729235F1A00BF9262 /* ycore_transaction_list_manual.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ycore_transaction_list_manual.png; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DE1DCB27260C6B8A0093106B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DE1DCB21260C6B8A0093106B = {
+			isa = PBXGroup;
+			children = (
+				DE1DCB2C260C6B8A0093106B /* YcoreResourceBundle */,
+				DE1DCB2B260C6B8A0093106B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DE1DCB2B260C6B8A0093106B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DE1DCB2A260C6B8A0093106B /* YcoreResourceBundle.bundle */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DE1DCB2C260C6B8A0093106B /* YcoreResourceBundle */ = {
+			isa = PBXGroup;
+			children = (
+				DE2E5D712634110700F8A814 /* videoplayer */,
+				DE219216263176AA00F87B6A /* qrsanner */,
+				DE2191E52631626300F87B6A /* ycore_default_page.png */,
+				DE77F5A82A11FF4200681839 /* ycore_setting_log.png */,
+				DE66300F27F2A0D000D8CFF9 /* ycore_tts_try_doing.gif */,
+				DE7E3AF6291B544C0052BC28 /* ycore_login_agreement_selected.png */,
+				DE7E3AF5291B544C0052BC28 /* ycore_login_agreement_unSelected.png */,
+				DE3A0F902696CC24007151C2 /* ycore_record_condition_check.png */,
+				DED98898281281B1009764A2 /* ycore_record_function_check_doing.png */,
+				DED98897281281B1009764A2 /* ycore_record_function_check_ok.png */,
+				DED98896281281B0009764A2 /* ycore_record_function_check_question.png */,
+				DED98899281281B1009764A2 /* ycore_record_function_check_start.png */,
+				DED9889A281281B1009764A2 /* ycore_record_function_check_warning.png */,
+				DE3A0F912696CC24007151C2 /* ycore_record_condition_unCheck.png */,
+				DEA4BA76263AB1690087273E /* ycore_idcard_recognize_loading.gif */,
+				DE3ECED826B24CF500F6D6F2 /* ycore_idcard_recognize_default.png */,
+				DE1B20F32648D6B9002B2AE6 /* ycore_in_fullscreen@2x.png */,
+				DE1B20F42648D6B9002B2AE6 /* ycore_out_fullscreen@2x.png */,
+				DE1C75EC26281C25009C7B61 /* ycore_asr_loding.gif */,
+				DE186841263698FB002BBDF0 /* ycore_video_default_thumb.png */,
+				DE1C75DE26281C24009C7B61 /* ycore_back.png */,
+				DE1C75DA26281C23009C7B61 /* ycore_default_portrait.png */,
+				DE1C75F726281C26009C7B61 /* ycore_detect_fail.png */,
+				DE1C760B26281C28009C7B61 /* ycore_detect_success.png */,
+				DE1C75DF26281C24009C7B61 /* ycore_donut_selected.png */,
+				DE1C75ED26281C25009C7B61 /* ycore_donut.png */,
+				DE1C75D126281C22009C7B61 /* ycore_error.png */,
+				DE1C75E226281C24009C7B61 /* ycore_face_number_bg.png */,
+				DE1C75E026281C24009C7B61 /* ycore_home_add.png */,
+				DE1C75E726281C24009C7B61 /* ycore_home_banner.png */,
+				DE1C760E26281C28009C7B61 /* ycore_hud_close.png */,
+				DE1C75FC26281C26009C7B61 /* ycore_hud_success.png */,
+				DE1C75F026281C25009C7B61 /* ycore_hud_warning.png */,
+				DE1C760926281C28009C7B61 /* ycore_lanuchImage.png */,
+				DE1C75D826281C23009C7B61 /* ycore_list_header_adorn.png */,
+				DE1C75FA26281C26009C7B61 /* ycore_login_account.png */,
+				DE1C761426281C29009C7B61 /* ycore_login_header.png */,
+				DE1C75F326281C26009C7B61 /* ycore_login_pwd.png */,
+				DE1C760726281C27009C7B61 /* ycore_login_secret.png */,
+				DE1C75F626281C26009C7B61 /* ycore_login_unSecret.png */,
+				DE1C760D26281C28009C7B61 /* ycore_logo.png */,
+				DE1C75D326281C23009C7B61 /* ycore_media_start_record.png */,
+				DE1C760C26281C28009C7B61 /* ycore_media_video_player.png */,
+				DE1C760A26281C28009C7B61 /* ycore_navi_back@2x.png */,
+				DE1C760826281C28009C7B61 /* ycore_navi_back@3x.png */,
+				DE1C75E326281C24009C7B61 /* ycore_next.png */,
+				DE1C75FD26281C26009C7B61 /* ycore_record_camera.png */,
+				DE1C75E926281C25009C7B61 /* ycore_record_pop_close_white.png */,
+				DE1C75E626281C24009C7B61 /* ycore_record_pop_pause.png */,
+				DE1C75FE26281C27009C7B61 /* ycore_record_pop_player.png */,
+				DE1C760326281C27009C7B61 /* ycore_record_pop_refresh.png */,
+				DE1C75D926281C23009C7B61 /* ycore_record_reject_season.png */,
+				DE1C760026281C27009C7B61 /* ycore_record_reject_suggestion.png */,
+				DE1C75D426281C23009C7B61 /* ycore_record_sign.png */,
+				DE1C760226281C27009C7B61 /* ycore_record_sound_close.png */,
+				DE1C75F426281C26009C7B61 /* ycore_record_sound_open.png */,
+				DE1C75DD26281C24009C7B61 /* ycore_record_voice_play_check_red.png */,
+				DE1C75E426281C24009C7B61 /* ycore_record_voice_play_check.png */,
+				DE1C761126281C28009C7B61 /* ycore_record_voice_play_unCheck_red.png */,
+				DE1C75F526281C26009C7B61 /* ycore_record_voice_play_unCheck.png */,
+				DE1C75CD26281C22009C7B61 /* ycore_record.png */,
+				DE11188E28A0F05F00701644 /* ycore_network_bad.png */,
+				DE11188F28A0F05F00701644 /* ycore_network_common.png */,
+				DE11189028A0F05F00701644 /* ycore_network_good.png */,
+				DE1C75FF26281C27009C7B61 /* ycore_setting_header.png */,
+				DE1C75EB26281C25009C7B61 /* ycore_setting_next.png */,
+				DE1C75CF26281C22009C7B61 /* ycore_setting_question.png */,
+				DE1C761226281C28009C7B61 /* ycore_setting_rule.png */,
+				DE1C75D226281C23009C7B61 /* ycore_setting_update.png */,
+				DE1C75E826281C25009C7B61 /* ycore_setting_voice_role.png */,
+				DE1C75EE26281C25009C7B61 /* ycore_setting_voice_speed.png */,
+				DE1C75EF26281C25009C7B61 /* ycore_setting_voice_try.png */,
+				DE1C75E526281C24009C7B61 /* ycore_setting_wifi.png */,
+				DE96367C293DF43F007499CE /* ycore_setting_version.png */,
+				DEB60A3B2936173800E1AB35 /* ycore_setting_certificate_upload.png */,
+				DEB60A3529360F5900E1AB35 /* ycore_certificate__camera_id_card_face.png */,
+				DEB60A3129360F5800E1AB35 /* ycore_certificate_camera_id_card_emblem.png */,
+				DEB60A3229360F5800E1AB35 /* ycore_certificate_list_acquisition.png */,
+				DEB60A3329360F5900E1AB35 /* ycore_certificate_list_id_card_emblem.png */,
+				DEB60A3429360F5900E1AB35 /* ycore_certificate_list_id_card_face.png */,
+				DE9C991C2939D7B9005032F2 /* ycore_certificate_camera.png */,
+				DE1C75FB26281C26009C7B61 /* ycore_site_selected.png */,
+				DE1C760126281C27009C7B61 /* ycore_site.png */,
+				DEDA171729235F1A00BF9262 /* ycore_transaction_list_manual.png */,
+				DEDA171629235F1900BF9262 /* ycore_transaction_list_system.png */,
+				DE1C75D526281C23009C7B61 /* ycore_speech_recognition_doing.png */,
+				DE1C75F126281C25009C7B61 /* ycore_speech_recognition_fail.png */,
+				DE1C75DB26281C23009C7B61 /* ycore_tabBar_home_selected@2x.png */,
+				DE1C761326281C28009C7B61 /* ycore_tabBar_home_selected@3x.png */,
+				DE1C75D726281C23009C7B61 /* ycore_tabBar_home@2x.png */,
+				DE1C761026281C28009C7B61 /* ycore_tabBar_home@3x.png */,
+				DE1C75DC26281C24009C7B61 /* ycore_tabBar_rejected_selected@2x.png */,
+				DE1C75CE26281C22009C7B61 /* ycore_tabBar_rejected_selected@3x.png */,
+				DE1C760426281C27009C7B61 /* ycore_tabBar_rejected@2x.png */,
+				DE1C75D626281C23009C7B61 /* ycore_tabBar_rejected@3x.png */,
+				DE1C75E126281C24009C7B61 /* ycore_tabBar_setting_selected@2x.png */,
+				DE1C760626281C27009C7B61 /* ycore_tabBar_setting_selected@3x.png */,
+				DE1C75D026281C22009C7B61 /* ycore_tabBar_setting@2x.png */,
+				DE1C75CC26281C22009C7B61 /* ycore_tabBar_setting@3x.png */,
+				DE1C760F26281C28009C7B61 /* ycore_tabBar_uploaded_selected@2x.png */,
+				DE1C75F226281C25009C7B61 /* ycore_tabBar_uploaded_selected@3x.png */,
+				DE1C75F826281C26009C7B61 /* ycore_tabBar_uploaded@2x.png */,
+				DE1C760526281C27009C7B61 /* ycore_tabBar_uploaded@3x.png */,
+				DE1C75EA26281C25009C7B61 /* ycore_voice_pause.png */,
+				DE1C75F926281C26009C7B61 /* ycore_voice_play.png */,
+				DE1DCB2D260C6B8A0093106B /* Info.plist */,
+			);
+			path = YcoreResourceBundle;
+			sourceTree = "<group>";
+		};
+		DE219216263176AA00F87B6A /* qrsanner */ = {
+			isa = PBXGroup;
+			children = (
+				DE219217263176AA00F87B6A /* QRCodeScanLine@2x.png */,
+				DE219218263176AA00F87B6A /* ScanQR3@2x.png */,
+				DE219219263176AA00F87B6A /* ScanQR1@2x.png */,
+				DE21921A263176AA00F87B6A /* ScanQR4@2x.png */,
+				DE21921B263176AA00F87B6A /* ScanQR2@2x.png */,
+			);
+			path = qrsanner;
+			sourceTree = "<group>";
+		};
+		DE2E5D712634110700F8A814 /* videoplayer */ = {
+			isa = PBXGroup;
+			children = (
+				DE2E5D722634110700F8A814 /* player_play@2x.png */,
+				DE2E5D732634110700F8A814 /* player_pause@3x.png */,
+				DE2E5D742634110700F8A814 /* player_back@3x.png */,
+				DE2E5D752634110700F8A814 /* player_back@2x.png */,
+				DE2E5D762634110700F8A814 /* player_pause@2x.png */,
+				DE2E5D772634110700F8A814 /* player_play@3x.png */,
+				DE2E5D782634110700F8A814 /* player_restart.png */,
+				DE2E5D792634110700F8A814 /* player_restart@2x.png */,
+				DE2E5D7A2634110700F8A814 /* player_restart@3x.png */,
+				DE2E5D7B2634110700F8A814 /* player_slider.png */,
+				DE2E5D7C2634110700F8A814 /* player_pause.png */,
+				DE2E5D7D2634110700F8A814 /* player_slider@2x.png */,
+				DE2E5D7E2634110700F8A814 /* player_bottom_shadow.png */,
+				DE2E5D7F2634110700F8A814 /* player_slider@3x.png */,
+				DE2E5D802634110700F8A814 /* player_top_shadow.png */,
+			);
+			path = videoplayer;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DE1DCB29260C6B8A0093106B /* YcoreResourceBundle */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DE1DCB30260C6B8A0093106B /* Build configuration list for PBXNativeTarget "YcoreResourceBundle" */;
+			buildPhases = (
+				DE1DCB26260C6B8A0093106B /* Sources */,
+				DE1DCB27260C6B8A0093106B /* Frameworks */,
+				DE1DCB28260C6B8A0093106B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YcoreResourceBundle;
+			productName = YcoreResourceBundle;
+			productReference = DE1DCB2A260C6B8A0093106B /* YcoreResourceBundle.bundle */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DE1DCB22260C6B8A0093106B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1240;
+				TargetAttributes = {
+					DE1DCB29260C6B8A0093106B = {
+						CreatedOnToolsVersion = 12.4;
+					};
+				};
+			};
+			buildConfigurationList = DE1DCB25260C6B8A0093106B /* Build configuration list for PBXProject "YcoreResourceBundle" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DE1DCB21260C6B8A0093106B;
+			productRefGroup = DE1DCB2B260C6B8A0093106B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DE1DCB29260C6B8A0093106B /* YcoreResourceBundle */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DE1DCB28260C6B8A0093106B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE1C762326281C29009C7B61 /* ycore_default_portrait.png in Resources */,
+				DED9889F281281B1009764A2 /* ycore_record_function_check_warning.png in Resources */,
+				DE1C763626281C29009C7B61 /* ycore_donut.png in Resources */,
+				DE1C762426281C29009C7B61 /* ycore_tabBar_home_selected@2x.png in Resources */,
+				DE1C765D26281C29009C7B61 /* ycore_login_header.png in Resources */,
+				DE2E5D892634110800F8A814 /* player_restart@3x.png in Resources */,
+				DE7E3AF8291B544C0052BC28 /* ycore_login_agreement_selected.png in Resources */,
+				DE2E5D8B2634110800F8A814 /* player_pause.png in Resources */,
+				DE1C763326281C29009C7B61 /* ycore_voice_pause.png in Resources */,
+				DE1C763E26281C29009C7B61 /* ycore_record_voice_play_unCheck.png in Resources */,
+				DE21921D263176AA00F87B6A /* ScanQR3@2x.png in Resources */,
+				DE96367D293DF43F007499CE /* ycore_setting_version.png in Resources */,
+				DE1C762E26281C29009C7B61 /* ycore_setting_wifi.png in Resources */,
+				DE1C764926281C29009C7B61 /* ycore_record_reject_suggestion.png in Resources */,
+				DE9C991D2939D7B9005032F2 /* ycore_certificate_camera.png in Resources */,
+				DE1C763B26281C29009C7B61 /* ycore_tabBar_uploaded_selected@3x.png in Resources */,
+				DED9889B281281B1009764A2 /* ycore_record_function_check_question.png in Resources */,
+				DED9889C281281B1009764A2 /* ycore_record_function_check_ok.png in Resources */,
+				DE1C762526281C29009C7B61 /* ycore_tabBar_rejected_selected@2x.png in Resources */,
+				DE2E5D8A2634110800F8A814 /* player_slider.png in Resources */,
+				DE77F5A92A11FF4200681839 /* ycore_setting_log.png in Resources */,
+				DE66301027F2A0D000D8CFF9 /* ycore_tts_try_doing.gif in Resources */,
+				DE1C764426281C29009C7B61 /* ycore_site_selected.png in Resources */,
+				DE1C761526281C29009C7B61 /* ycore_tabBar_setting@3x.png in Resources */,
+				DEA4BA77263AB1690087273E /* ycore_idcard_recognize_loading.gif in Resources */,
+				DE1C764626281C29009C7B61 /* ycore_record_camera.png in Resources */,
+				DE3A0F922696CC24007151C2 /* ycore_record_condition_check.png in Resources */,
+				DE1C765526281C29009C7B61 /* ycore_media_video_player.png in Resources */,
+				DEDA171829235F1A00BF9262 /* ycore_transaction_list_system.png in Resources */,
+				DE1C764726281C29009C7B61 /* ycore_record_pop_player.png in Resources */,
+				DE219220263176AA00F87B6A /* ScanQR2@2x.png in Resources */,
+				DE1C763426281C29009C7B61 /* ycore_setting_next.png in Resources */,
+				DE1C763826281C29009C7B61 /* ycore_setting_voice_try.png in Resources */,
+				DE21921C263176AA00F87B6A /* QRCodeScanLine@2x.png in Resources */,
+				DE1C763C26281C29009C7B61 /* ycore_login_pwd.png in Resources */,
+				DEB60A3629360F5900E1AB35 /* ycore_certificate_camera_id_card_emblem.png in Resources */,
+				DE1C763D26281C29009C7B61 /* ycore_record_sound_open.png in Resources */,
+				DE2191E62631626300F87B6A /* ycore_default_page.png in Resources */,
+				DE1C763126281C29009C7B61 /* ycore_setting_voice_role.png in Resources */,
+				DE1C761626281C29009C7B61 /* ycore_record.png in Resources */,
+				DE186842263698FB002BBDF0 /* ycore_video_default_thumb.png in Resources */,
+				DE2E5D862634110800F8A814 /* player_play@3x.png in Resources */,
+				DE1C763926281C29009C7B61 /* ycore_hud_warning.png in Resources */,
+				DE1C761E26281C29009C7B61 /* ycore_speech_recognition_doing.png in Resources */,
+				DE2E5D8E2634110800F8A814 /* player_slider@3x.png in Resources */,
+				DE11189228A0F05F00701644 /* ycore_network_common.png in Resources */,
+				DE1C764126281C29009C7B61 /* ycore_tabBar_uploaded@2x.png in Resources */,
+				DE1C762126281C29009C7B61 /* ycore_list_header_adorn.png in Resources */,
+				DE3ECED926B24CF500F6D6F2 /* ycore_idcard_recognize_default.png in Resources */,
+				DE1B20F52648D6B9002B2AE6 /* ycore_in_fullscreen@2x.png in Resources */,
+				DE1C764826281C29009C7B61 /* ycore_setting_header.png in Resources */,
+				DE1C764226281C29009C7B61 /* ycore_voice_play.png in Resources */,
+				DE1C762926281C29009C7B61 /* ycore_home_add.png in Resources */,
+				DE1C762726281C29009C7B61 /* ycore_back.png in Resources */,
+				DE1C765726281C29009C7B61 /* ycore_hud_close.png in Resources */,
+				DE1C764C26281C29009C7B61 /* ycore_record_pop_refresh.png in Resources */,
+				DE1C762C26281C29009C7B61 /* ycore_next.png in Resources */,
+				DE21921F263176AA00F87B6A /* ScanQR4@2x.png in Resources */,
+				DE1C765426281C29009C7B61 /* ycore_detect_success.png in Resources */,
+				DE2E5D8C2634110800F8A814 /* player_slider@2x.png in Resources */,
+				DE1C763026281C29009C7B61 /* ycore_home_banner.png in Resources */,
+				DE1C762F26281C29009C7B61 /* ycore_record_pop_pause.png in Resources */,
+				DE1B20F62648D6B9002B2AE6 /* ycore_out_fullscreen@2x.png in Resources */,
+				DE1C761726281C29009C7B61 /* ycore_tabBar_rejected_selected@3x.png in Resources */,
+				DE1C761F26281C29009C7B61 /* ycore_tabBar_rejected@3x.png in Resources */,
+				DE2E5D8F2634110800F8A814 /* player_top_shadow.png in Resources */,
+				DE1C765926281C29009C7B61 /* ycore_tabBar_home@3x.png in Resources */,
+				DED9889D281281B1009764A2 /* ycore_record_function_check_doing.png in Resources */,
+				DE2E5D832634110800F8A814 /* player_back@3x.png in Resources */,
+				DE1C765626281C29009C7B61 /* ycore_logo.png in Resources */,
+				DE1C761C26281C29009C7B61 /* ycore_media_start_record.png in Resources */,
+				DE2E5D852634110800F8A814 /* player_pause@2x.png in Resources */,
+				DEDA171929235F1A00BF9262 /* ycore_transaction_list_manual.png in Resources */,
+				DE1C765326281C29009C7B61 /* ycore_navi_back@2x.png in Resources */,
+				DE2E5D822634110800F8A814 /* player_pause@3x.png in Resources */,
+				DE1C764A26281C29009C7B61 /* ycore_site.png in Resources */,
+				DE2E5D882634110800F8A814 /* player_restart@2x.png in Resources */,
+				DE1C763A26281C29009C7B61 /* ycore_speech_recognition_fail.png in Resources */,
+				DE2E5D8D2634110800F8A814 /* player_bottom_shadow.png in Resources */,
+				DEB60A3829360F5900E1AB35 /* ycore_certificate_list_id_card_emblem.png in Resources */,
+				DE11189328A0F05F00701644 /* ycore_network_good.png in Resources */,
+				DE1C763F26281C29009C7B61 /* ycore_login_unSecret.png in Resources */,
+				DED9889E281281B1009764A2 /* ycore_record_function_check_start.png in Resources */,
+				DE1C762226281C29009C7B61 /* ycore_record_reject_season.png in Resources */,
+				DE1C765A26281C29009C7B61 /* ycore_record_voice_play_unCheck_red.png in Resources */,
+				DE1C764026281C29009C7B61 /* ycore_detect_fail.png in Resources */,
+				DE1C764F26281C29009C7B61 /* ycore_tabBar_setting_selected@3x.png in Resources */,
+				DE1C762026281C29009C7B61 /* ycore_tabBar_home@2x.png in Resources */,
+				DE3A0F932696CC24007151C2 /* ycore_record_condition_unCheck.png in Resources */,
+				DEB60A3A29360F5900E1AB35 /* ycore_certificate__camera_id_card_face.png in Resources */,
+				DE2E5D872634110800F8A814 /* player_restart.png in Resources */,
+				DE1C765B26281C29009C7B61 /* ycore_setting_rule.png in Resources */,
+				DE2E5D842634110800F8A814 /* player_back@2x.png in Resources */,
+				DE7E3AF7291B544C0052BC28 /* ycore_login_agreement_unSelected.png in Resources */,
+				DE1C762B26281C29009C7B61 /* ycore_face_number_bg.png in Resources */,
+				DE1C761926281C29009C7B61 /* ycore_tabBar_setting@2x.png in Resources */,
+				DE1C764526281C29009C7B61 /* ycore_hud_success.png in Resources */,
+				DE11189128A0F05F00701644 /* ycore_network_bad.png in Resources */,
+				DE1C764B26281C29009C7B61 /* ycore_record_sound_close.png in Resources */,
+				DE1C764D26281C29009C7B61 /* ycore_tabBar_rejected@2x.png in Resources */,
+				DE1C762826281C29009C7B61 /* ycore_donut_selected.png in Resources */,
+				DEB60A3C2936173800E1AB35 /* ycore_setting_certificate_upload.png in Resources */,
+				DE1C765826281C29009C7B61 /* ycore_tabBar_uploaded_selected@2x.png in Resources */,
+				DE1C763226281C29009C7B61 /* ycore_record_pop_close_white.png in Resources */,
+				DE1C765026281C29009C7B61 /* ycore_login_secret.png in Resources */,
+				DE1C761826281C29009C7B61 /* ycore_setting_question.png in Resources */,
+				DE2E5D812634110700F8A814 /* player_play@2x.png in Resources */,
+				DE1C764E26281C29009C7B61 /* ycore_tabBar_uploaded@3x.png in Resources */,
+				DE1C765226281C29009C7B61 /* ycore_lanuchImage.png in Resources */,
+				DE1C762D26281C29009C7B61 /* ycore_record_voice_play_check.png in Resources */,
+				DE1C761D26281C29009C7B61 /* ycore_record_sign.png in Resources */,
+				DEB60A3729360F5900E1AB35 /* ycore_certificate_list_acquisition.png in Resources */,
+				DE1C762626281C29009C7B61 /* ycore_record_voice_play_check_red.png in Resources */,
+				DE1C763526281C29009C7B61 /* ycore_asr_loding.gif in Resources */,
+				DE21921E263176AA00F87B6A /* ScanQR1@2x.png in Resources */,
+				DE1C761B26281C29009C7B61 /* ycore_setting_update.png in Resources */,
+				DE1C761A26281C29009C7B61 /* ycore_error.png in Resources */,
+				DE1C765126281C29009C7B61 /* ycore_navi_back@3x.png in Resources */,
+				DE1C765C26281C29009C7B61 /* ycore_tabBar_home_selected@3x.png in Resources */,
+				DE1C763726281C29009C7B61 /* ycore_setting_voice_speed.png in Resources */,
+				DE1C764326281C29009C7B61 /* ycore_login_account.png in Resources */,
+				DEB60A3929360F5900E1AB35 /* ycore_certificate_list_id_card_face.png in Resources */,
+				DE1C762A26281C29009C7B61 /* ycore_tabBar_setting_selected@2x.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DE1DCB26260C6B8A0093106B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		DE1DCB2E260C6B8A0093106B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		DE1DCB2F260C6B8A0093106B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		DE1DCB31260C6B8A0093106B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = NO;
+				COPY_PHASE_STRIP = NO;
+				DEVELOPMENT_TEAM = 7JGX9RRF2Q;
+				INFOPLIST_FILE = YcoreResourceBundle/Info.plist;
+				INSTALL_PATH = "";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ycore.YcoreResourceBundle;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = NO;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+		DE1DCB32260C6B8A0093106B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = NO;
+				COPY_PHASE_STRIP = YES;
+				DEVELOPMENT_TEAM = 7JGX9RRF2Q;
+				INFOPLIST_FILE = YcoreResourceBundle/Info.plist;
+				INSTALL_PATH = "";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ycore.YcoreResourceBundle;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = NO;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DE1DCB25260C6B8A0093106B /* Build configuration list for PBXProject "YcoreResourceBundle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE1DCB2E260C6B8A0093106B /* Debug */,
+				DE1DCB2F260C6B8A0093106B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DE1DCB30260C6B8A0093106B /* Build configuration list for PBXNativeTarget "YcoreResourceBundle" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE1DCB31260C6B8A0093106B /* Debug */,
+				DE1DCB32260C6B8A0093106B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DE1DCB22260C6B8A0093106B /* Project object */;
+}

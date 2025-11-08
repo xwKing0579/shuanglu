@@ -1,0 +1,6 @@
+framework module MoonLight_iOS {
+  umbrella header "MoonLight_iOS-umbrella.h"
+
+  export *
+  module * { export * }
+}

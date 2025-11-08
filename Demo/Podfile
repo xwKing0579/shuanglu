@@ -1,0 +1,82 @@
+# Uncomment the next line to define a global platform for your project
+platform :ios, '9.0'
+
+source 'https://github.com/CocoaPods/Specs.git'
+
+workspace 'Demo'
+
+use_frameworks!
+
+def shared_pods
+  pod 'Masonry'
+  pod 'YYModel'
+  pod 'WebViewJavascriptBridge', '~> 6.0'
+  #  删除WebViewJavascriptBridge中的WebViewJavascriptBridge.h和WebViewJavascriptBridge.m文件
+  pre_install do |installer|
+    dir_web = File.join(installer.sandbox.pod_dir('WebViewJavascriptBridge'), 'WebViewJavascriptBridge')
+    Dir.foreach(dir_web) {|x|
+      real_path = File.join(dir_web, x)
+      if (!File.directory?(real_path) && File.exists?(real_path))
+        if(x == 'WebViewJavascriptBridge.h' || x == 'WebViewJavascriptBridge.m')
+          File.delete(real_path)
+        end
+      end
+    }
+  end
+  pod 'WCDB'
+  pod 'MJRefresh'
+  pod 'WechatOpenSDK'
+  pod 'TXLiteAVSDK_TRTC', '11.3.14333'
+  pod 'TXIMSDK_iOS'
+  pod 'IQKeyboardManager'
+  pod 'CocoaAsyncSocket'
+  pod 'SDWebImage'
+  pod 'LBXZBarSDK'
+  pod 'MoonLight_iOS'
+  #  pod 'CocoaDebug', :configurations => ['Debug']
+  
+end
+
+target 'Demo' do
+  project 'Demo'
+  shared_pods
+  #  pod 'Bugly'
+  pod 'BuglyPro'
+end
+
+target 'YcoreRecordSDK' do
+  project '../YcoreRecordSDK/YcoreRecordSDK'
+  shared_pods
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings["EXCLUDED_ARCHS[sdk=iphonesimulator*]"] = "arm64"
+      if config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'].to_f < 11.0
+        config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '11.0'
+        config.build_settings['ONLY_ACTIVE_ARCH'] = 'NO'
+      end
+    end
+  end
+end
+
+post_integrate do |installer|
+  compiler_flags_key = 'COMPILER_FLAGS'
+  project_path = 'Pods/Pods.xcodeproj'
+  
+  project = Xcodeproj::Project.open(project_path)
+  project.targets.each do |target|
+    target.build_phases.each do |build_phase|
+      if build_phase.is_a?(Xcodeproj::Project::Object::PBXSourcesBuildPhase)
+        build_phase.files.each do |file|
+          if !file.settings.nil? && file.settings.key?(compiler_flags_key)
+            compiler_flags = file.settings[compiler_flags_key]
+            file.settings[compiler_flags_key] = compiler_flags.gsub(/-DOS_OBJECT_USE_OBJC=0\s*/, '')
+          end
+        end
+      end
+    end
+  end
+  project.save()
+end

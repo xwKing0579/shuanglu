@@ -1,0 +1,6 @@
+framework module Pods_YcoreRecordSDK {
+  umbrella header "Pods-YcoreRecordSDK-umbrella.h"
+
+  export *
+  module * { export * }
+}
